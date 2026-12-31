@@ -11,300 +11,280 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UNIQLO男裝精選">
-<meta property="og:description" content="一眼看懂原價就值得買的男裝、該等的價格，以及適用的顏色與尺寸。">
+<meta property="og:description" content="左圖右文的男裝精選清單，並排比較查核價、建議入手價和原價。">
 <meta property="og:image" content="https://www.uniqlo.com/tw/hmall/test/u0000000054856/main/first/561/1.jpg">
 <meta property="og:url" content="https://crypto-wei.github.io/uniqlo-guide/">
 <link rel="canonical" href="https://crypto-wei.github.io/uniqlo-guide/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath fill='%23d92927' d='M3 9 26 2l7 24-23 7z'/%3E%3Cpath d='m12 15 3 10 12-4M10 10l1 2' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://www.uniqlo.com">
 <style>
-:root {
-  --ink:#191a1c;
-  --secondary:#585b60;
-  --sub:#67696d;
-  --edge:#e5e5e2;
-  --signal:#cc2926;
-  --green:#1c6347;
-  --amber:#8d540f;
-  --paper:#f6f6f4;
-  font-family:"Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
-  color:var(--ink);
-  font-synthesis:none;
-  -webkit-text-size-adjust:100%;
-  -webkit-font-smoothing:antialiased;
-  background:#fff;
-  text-rendering:optimizeLegibility;
+:root{
+ --ink:#1d2124;--copy:#3d454a;--sub:#626b70;--rule:#e3e6e6;--paper:#f6f7f7;--red:#c72321;--green:#196045;--amber:#80500a;
+ --thumb:94px;--gutter:clamp(18px,1.95vw,28px);--name:clamp(198px,17.6vw,234px);--money:clamp(275px,24.6vw,325px);--action:78px;
+ --bar:76px;--legend:43px;--sticky:calc(var(--bar) + var(--legend));
+ color:var(--ink);background:white;font:15px/1.5 "Helvetica Neue",Arial,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+ -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility;
 }
-* {box-sizing:border-box}
-body,h1,h2,h3,h4,p,dl,dd,ul {margin:0}
-html {scrollbar-gutter:stable}
-a {color:inherit;text-decoration:none}
-img {max-width:100%;display:block}
+*{box-sizing:border-box}
+html{scrollbar-gutter:stable;scroll-padding-top:var(--sticky)}
+body,h1,h2,h3,p,dd,dl,ul{margin:0}
+ul{padding:0;list-style:none}
+a,button,summary,select{font:inherit;color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:0;padding:0;background:none}
+img{display:block;max-width:100%}
 [hidden]{display:none!important}
-button,a {font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-button {padding:0;border:none;background:none}
-:focus-visible {outline:3px solid #3275b7;outline-offset:4px}
-ul {list-style:none;padding:0}
-.ico {width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
-.wrap {width:min(92%,1192px);margin:auto}
-header,.stamp,h1,.verdict,.chips,.actions,.expand,.shop,.topline,.fold,.close {display:flex;align-items:center}
-header {min-height:95px;justify-content:space-between;gap:18px}
-.brand {width:41px;height:40px;margin-right:8px}
-h1 {font-size:26px;line-height:1.2;font-weight:750;letter-spacing:.035em;white-space:nowrap}
-h1 span {font-size:29px;font-weight:800;letter-spacing:-.045em;margin-right:12px}
-.stamp {gap:8px;color:#5e6163;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
-.stamp i {width:1px;height:13px;background:#d6d6d1;margin:0 5px}
-.stamp .ico {width:17px;height:17px}
-.rack {--cols:3;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:40px 26px;align-items:stretch;padding:0 0 48px}
-.card {min-width:0;display:flex;flex-direction:column;scroll-margin-top:18px}
-.visual {position:relative;isolation:isolate;aspect-ratio:1.08;background:#f2f2f0;border-radius:10px;overflow:hidden}
-.visual a {position:absolute;inset:0;display:block}
-.visual a:focus-visible {outline-offset:-4px}
-.visual img {width:100%;height:100%;object-fit:cover;object-position:50% var(--focus)}
-.visual.flat {background:#ebecee}
-.visual.flat img {object-fit:contain;transform:none}
-.broken {display:grid;gap:12px;place-content:center;justify-items:center;color:var(--secondary);font-size:14px;height:100%;background:#f0f1ef}
-.broken .ico {width:40px;height:40px;stroke-width:1.3}
-.chips {position:absolute;left:14px;bottom:14px;max-width:calc(100% - 28px);gap:6px;pointer-events:none;flex-wrap:wrap}
-.verdict,.scope {border-radius:5px;font-size:13px;line-height:1;font-weight:650;background:rgba(255,255,255,.96);box-shadow:0 1px 3px #1c191410;white-space:nowrap}
-.verdict {gap:6px;padding:8px 11px 8px 9px}
-.verdict i {display:grid;place-items:center;width:16px;height:16px}
-.verdict .ico {width:16px;height:16px;stroke-width:2.1}
-.regular .verdict {color:var(--green)}
-.regular .verdict i {border-radius:50%;color:white;background:var(--green)}
-.regular .verdict .ico {width:13px;height:13px;stroke-width:2.65}
-.deal .verdict {color:var(--signal)}
-.hold .verdict {color:var(--amber)}
-.scope {padding:9.5px 10px;color:#434443;font-weight:550}
-h2 {margin:16px 0 6px;font-size:21px;line-height:1.42;letter-spacing:.01em;font-weight:700;text-wrap:balance;overflow-wrap:anywhere}
-.reason {color:var(--secondary);font-size:15px;line-height:1.65;letter-spacing:.005em;min-height:3.3em;text-wrap:pretty}
-.prices {display:grid;grid-template-columns:1.06fr 1.06fr .8fr;gap:3px;align-items:start;margin-top:auto;padding:17px 0 16px;font-variant-numeric:tabular-nums}
-.prices>div {display:grid;gap:3px;align-items:baseline}
-.prices dt {font-size:13px;font-weight:500;line-height:1.5;color:var(--sub)}
-.prices dd {display:flex;align-items:baseline;font-size:20px;line-height:28px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
-.prices dd span {font-size:.78em;margin-right:2px;letter-spacing:0}
-.prices>div:first-child dd {font-size:25px;font-weight:750;letter-spacing:-.032em}
-.prices>div:last-child dd {font-weight:500;color:var(--secondary)}
-.deal .prices>div:first-child dd,.regular .prices>div:first-child dd {color:var(--signal)}
-.actions {border-top:1px solid var(--edge);padding-top:12px;justify-content:space-between;gap:12px}
-.shop,.expand {justify-content:center;gap:8px;min-height:40px;border-radius:7px;transition:background-color .15s,color .15s;font-size:14px;font-weight:600;line-height:1.4;white-space:nowrap}
-.shop {padding:0 17px;background:#222324;color:#fff}
-.shop .ico {width:16px;height:16px}
-.expand {color:#414244}
-.expand .ico {width:17px;height:17px;transition:transform .18s}
-.expand[aria-expanded=true] .ico,.fold .ico {transform:rotate(180deg)}
-.expand[aria-expanded=true] {color:var(--signal)}
-.details {grid-column:1/-1;scroll-margin-top:116px;min-width:0;padding:0;position:relative;margin:-16px 0 0;background:var(--paper);border-radius:10px}
-.details:before {position:absolute;top:-9px;content:"";background:var(--paper);width:18px;height:18px;left:var(--pos);transform:translateX(-50%) rotate(45deg)}
-.inner {padding:26px 32px 14px}
-.topline {justify-content:space-between;gap:16px;border-bottom:1px solid #dcdedb;padding-bottom:14px;margin-bottom:19px}
-h3 {font-size:21px;line-height:1.45;letter-spacing:.02em}
-.close {justify-content:center;border-radius:50%;background:white;width:40px;height:40px;flex:none}
-.close .ico {width:20px;height:20px}
-.columns {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);column-gap:5%}
-h4 {font-size:16px;font-weight:700;line-height:1.6;margin-bottom:7px}
-p+h4 {margin-top:20px}
-.columns p {font-size:15px;line-height:1.8;color:#494d50;text-wrap:pretty}
-.columns .fine {color:var(--sub);font-size:13px;line-height:1.7}
-.columns li+li {border-top:1px solid #dededa}
-.columns a {display:flex;align-items:center;gap:14px;border-radius:5px;padding:12px 4px;transition:background-color .15s}
-.columns strong {font-size:15px;line-height:1.5;letter-spacing:.01em}
-.columns small {display:block;font-size:13px;line-height:1.6;color:#535659;overflow-wrap:anywhere}
-.columns .ico {width:17px;height:17px;stroke-width:1.8}
-.brands {margin:3px 0 10px}
-.brands .money {text-align:right;font-size:16px;font-weight:600;white-space:nowrap;margin-left:auto}
-.brands .money small {font-size:12px;font-weight:400}
-.fold {width:100%;justify-content:center;min-height:44px;gap:5px;color:var(--secondary);margin-top:12px;font-size:14px}
-footer {border-top:1px solid var(--edge);padding:26px 0 42px;color:#636566;font-size:13px;line-height:1.85}
-footer a,noscript a {text-decoration:underline;text-underline-offset:3px}
-noscript ul {padding-bottom:32px;line-height:2}
-@media (hover:hover){
- .shop:hover {background:#424345}
- .expand:hover,.close:hover,.fold:hover,footer a:hover {color:var(--signal)}
- .columns a:hover {background:#fff}
- .visual img {transition:transform .35s ease}
- .visual a:hover img {transform:scale(1.018)}
-}
-@media(min-width:1510px) {
- .wrap {width:min(92%,1540px)}
- .rack {--cols:4}
-}
-@media(max-width:1100px) {
- .rack {gap:34px 20px}
- .wrap {width:93%}
- h2 {font-size:19px}
- .reason {font-size:14.5px}
- .inner {padding:22px 24px 14px}
- .prices>div:first-child dd {font-size:23px}
- .prices dd {font-size:19px}
- .shop {padding:0 14px}
- .expand,.shop {gap:5px}
-}
-@media(max-width:939px) {
- .rack {--cols:2;gap:34px 22px}
- .wrap {width:92%}
- header {min-height:82px}
- .columns {column-gap:3.6%}
- .columns a {gap:9px}
- .reason {font-size:15px}
-}
-@media(max-width:760px) {
- .columns {grid-template-columns:100%;row-gap:20px}
- .inner {padding:20px 19px 10px}
- .stamp {font-size:12px;gap:5px}
- h1 {font-size:21px}
- h1 span {font-size:24px;margin-right:8px}
- .brand {width:35px;height:33px;margin-right:5px}
- .shop {padding:0 12px}
- .chips {left:10px;bottom:10px;max-width:calc(100% - 20px)}
- .verdict,.scope {font-size:12px}
- .scope {padding:9px 7px}
- .verdict {padding:7px 8px}
- .rack {column-gap:16px}
-}
-@media(max-width:639px) {
- .wrap {width:min(100% - 36px,470px)}
- header {gap:4px;min-height:76px}
- h1 {font-size:20px;letter-spacing:.015em}
- h1 span {font-size:22px;margin-right:7px}
- .brand {width:32px;height:32px;margin-right:4px}
- .stamp {display:grid;justify-items:end;gap:2px;line-height:1.28;font-size:12px}
- .stamp i,.stamp .ico,.stamp span:last-child {display:none}
- .stamp span:first-of-type:after {content:" · NT$"}
- .stamp time {font-size:13px;letter-spacing:.03em}
- .rack {--cols:1;row-gap:32px;padding-bottom:34px}
- .visual {aspect-ratio:1.1;border-radius:9px}
- .reason {min-height:0;font-size:15px}
- .chips {left:12px;bottom:12px}
- .verdict,.scope {font-size:13px}
- .verdict {padding:8px 10px 8px 9px}
- .scope {padding:9.5px 9px}
- h2 {font-size:21px;margin-top:14px}
- .prices {padding:14px 0}
- .prices>div:first-child dd {font-size:25px}
- .prices dd {font-size:20px}
- .shop,.expand {font-size:15px;min-height:44px;gap:7px}
- .shop {padding:0 18px}
- .details {margin-top:-12px;scroll-margin-top:125px}
- .actions {padding-top:11px}
- .inner {padding:16px 16px 7px}
- .topline {padding-bottom:11px;margin-bottom:15px}
- h3 {font-size:18px}
- .columns a {padding:12px 0;gap:9px}
- .columns .fine {font-size:12.5px}
- footer {font-size:12px}
-}
-@media(max-width:380px) {
- .wrap {width:calc(100% - 28px)}
- .brand {width:27px;height:27px}
- h1 {font-size:18px}
- h1 span {font-size:20px}
- .shop {padding:0 12px}
- .shop,.expand {font-size:14px;gap:4px}
- .prices>div:first-child dd {font-size:22px}
- .prices dd {font-size:18px}
- .prices dt,.verdict,.scope {font-size:12px}
- .scope {padding:10px 7px}
- .columns .ico {width:14px;height:14px}
-}
-@media(prefers-reduced-motion:reduce) {
- * {transition:none!important;scroll-behavior:auto!important}
- .visual a:hover img {transform:none}
-}
-@media print {
- .rack {--cols:2;gap:1.5em}
- .card {break-inside:avoid}
- .visual {max-height:270px}
- .expand,.close,.fold {display:none}
- .details {display:block;break-before:auto}
- .shop {color:var(--ink)}
-}
-/* 分類導覽 */
-:root {--bar:78px}
-html {scroll-padding-top:var(--bar)}
-header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;border-bottom:1px solid var(--edge);margin-bottom:18px;gap:clamp(14px,1.85vw,34px)}
-.stamp {white-space:nowrap}
-.categories {display:flex;align-items:stretch;align-self:stretch;flex:1;justify-content:center;gap:clamp(12px,1.6vw,28px)}
-.categories a {position:relative;min-height:44px;display:flex;align-items:center;justify-content:center;gap:5px;color:var(--secondary);font-size:15px;line-height:1.4;font-weight:550;white-space:nowrap;padding:0 2px;transition:color .15s}
-.categories a:focus-visible {outline-offset:-3px;border-radius:5px}
-.categories small {font-size:12px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--sub)}
-.categories a[aria-current] {font-weight:700;color:var(--ink)}
-.categories a[aria-current]::after {content:"";position:absolute;inset:auto 0 -1px;border-radius:2px 2px 0 0;background:var(--signal);height:3px}
-.categories a[aria-current] small {color:var(--signal);font-weight:650}
-@media(hover:hover) {.categories a:hover {color:var(--signal)}}
-.sr-only {position:absolute;width:1px;height:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%)}
-.details {scroll-margin-top:82px}
-
-@media(max-width:1140px) {
- :root {--mast:70px;--bar:48px}
- header {display:grid;grid-template-columns:1fr auto;grid-template-rows:var(--mast) auto;grid-template-areas:"brand date" "nav nav";gap:0;top:calc(-1 * var(--mast))}
- h1 {grid-area:brand}
- .stamp {grid-area:date}
- .categories {grid-area:nav;min-height:var(--bar);gap:clamp(20px,4vw,42px);justify-content:flex-start}
- .categories a {padding:0 4px}
-}
-@media(max-width:760px) {
- :root {--mast:62px;--bar:46px}
- header {margin-bottom:15px}
- .categories {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0}
- .categories a {font-size:14px;padding:0;gap:4px}
- .categories a[aria-current]::after {left:50%;right:auto;width:72%;max-width:52px;transform:translateX(-50%)}
-}
-@media(max-width:639px) {
- header {margin-inline:-6px;padding-inline:6px}
- .categories {margin-inline:-6px}
- .categories a {font-size:15px}
- .categories small {display:none}
- .details {scroll-margin-top:81px}
-}
-@media(max-width:380px) {
- .categories a {font-size:14px}
-}
-@media print {
- :root {--bar:0px}
- header {position:static;display:flex;min-height:52px}
- .categories {display:none}
-}
-/* 商品卡 */
-.card h2{margin:15px 0 4px;font-size:clamp(19px,1.56vw,22px);letter-spacing:.004em;text-wrap:pretty}
-.whyline{display:flex;align-items:center;justify-content:space-between;min-height:36px;gap:6px;margin-bottom:3px}
-.whyline h3{flex:none;display:flex;align-items:center;gap:7px;font-size:14px;line-height:1.4;font-weight:680;letter-spacing:.014em;color:#303335}
-.whyline h3:before{content:"";height:.92em;width:3px;background:var(--signal);border-radius:1px}
-.picker{position:relative;min-width:0;display:flex;align-items:center;gap:5px;min-height:30px;padding:5px 8px 5px 11px;border:1px solid #dbdddc;border-radius:6px;line-height:1.35;font-size:13px;font-weight:550;background:#fafaf9;color:#3c3e3f;transition:background .15s,border-color .15s}
-.picker span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.picker .ico{width:15px;height:15px;stroke-width:2}
-.picker select{margin:0;cursor:pointer;position:absolute;inset:-5px 0;width:100%;height:calc(100% + 10px);font-size:16px;opacity:0}
+:focus-visible{outline:3px solid #2875bf;outline-offset:3px}
+.ico{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+.sr-only,.why h3,.prices dt{position:absolute;clip-path:inset(50%);overflow:hidden;white-space:nowrap;width:1px;height:1px}
+.wrap{width:min(1216px,92%);margin:0 auto}
+.mast{position:sticky;top:0;z-index:6;background:#fff}
+.mast-row,.categories,.categories a,h1,.info summary,.picker,.chips,.verdict,.expand,.shop,.close,.fold,.change,.brands a{display:flex;align-items:center}
+.mast-row{height:var(--bar);gap:clamp(18px,2.2vw,35px);justify-content:space-between}
+h1{font-size:23px;font-weight:730;line-height:1.24;white-space:nowrap;letter-spacing:.025em}
+h1 span{font-size:26px;letter-spacing:-.048em;font-weight:800;margin-right:10px}
+.brand{height:36px;width:38px;margin-right:7px}
+.categories{align-self:stretch;justify-content:center;gap:clamp(14px,1.8vw,28px)}
+.categories a{position:relative;justify-content:center;white-space:nowrap;align-self:stretch;color:#596265;font-weight:530;font-size:15px;line-height:1.3;gap:5px}
+.categories a:focus-visible{outline-offset:-3px}
+.categories a[aria-current]{color:var(--ink);font-weight:700}
+.categories a[aria-current]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;border-radius:2px;background:var(--red);z-index:1}
+.categories small{font-size:12px;font-weight:450;color:var(--sub);font-variant-numeric:tabular-nums}
+.categories a[aria-current] small{color:var(--red);font-weight:650}
+.info{position:static}
+.currency{font-size:13px;font-weight:500;color:var(--sub);padding-right:12px;border-right:1px solid #d6dada;margin-right:5px;line-height:1.2}
+.info summary{gap:7px;min-height:42px;list-style:none;font-size:13px;white-space:nowrap;color:var(--sub)}
+.info summary::-webkit-details-marker{display:none}
+.info summary .ico{width:17px;height:17px}
+.info time{font-size:14px;letter-spacing:.02em;font-variant-numeric:tabular-nums;color:#333b3f;font-weight:550}
+.info[open] summary .ico{color:var(--red)}
+.method{width:min(345px,90vw);position:absolute;top:calc(100% + 4px);right:0;background:white;z-index:2;border:1px solid var(--rule);border-radius:10px;padding:20px 21px;box-shadow:0 8px 34px #1426301e;max-height:calc(100dvh - var(--bar) - var(--legend) - 16px);overflow:auto;overscroll-behavior:contain}
+.method h2{font-size:17px;line-height:1.4}
+.method p{margin-top:10px;font-size:14px;color:var(--copy);line-height:1.7;text-wrap:pretty}
+.method b{margin-right:.5em;color:var(--ink)}
+.layout{display:grid;grid-template-columns:var(--thumb) minmax(0,var(--name)) minmax(0,1fr) var(--money) var(--action);column-gap:var(--gutter)}
+.legend{align-items:center;min-height:var(--legend);font-size:13px;line-height:1.5;font-weight:560;letter-spacing:.025em;color:#596164;border-top:1px solid #dcdfe1;border-bottom:1px solid #e1e5e6;background:var(--paper)}
+.item-label{grid-column:1/3;padding-left:14px}
+.why-label{grid-column:3}
+.price-labels,.prices{display:grid;grid-template-columns:1.1fr 1.1fr .9fr;align-items:baseline;column-gap:10px;text-align:right;font-variant-numeric:tabular-nums}
+.card{border-bottom:1px solid var(--rule);scroll-margin-top:0;min-width:0;overflow-anchor:none}
+.row{grid-template-areas:"image item why prices shop" "image item expand chips shop";grid-template-rows:auto auto;align-items:center;padding:15px 0;position:relative}
+.visual{grid-area:image;align-self:center;position:relative;width:100%;aspect-ratio: .815;background:#f0f1f1;border-radius:6px;overflow:hidden;isolation:isolate}
+.visual a{display:block;position:absolute;inset:0}
+.visual img{width:100%;height:100%;object-fit:cover;object-position:50% var(--focus)}
+.visual.flat img{object-fit:contain;background:#eceef1}
+.broken{display:flex;width:100%;height:100%;font-size:12px;color:var(--sub);justify-content:center;align-items:center;gap:7px;flex-direction:column}
+.broken .ico{width:35px;height:35px;stroke-width:1.2}
+.item{grid-area:item;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:11px}
+.item h2{font-size:19px;line-height:1.42;font-weight:680;letter-spacing:.005em;text-wrap:pretty;overflow-wrap:anywhere}
+.picker{gap:8px;max-width:100%;position:relative;padding:4px 8px 4px 10px;border-radius:5px;border:1px solid #dce0e1;min-height:31px;background:#fff;color:#394144;font-size:13px;line-height:1.4;font-weight:510}
+.picker span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker .ico,.expand .ico{height:15px;width:15px}
+.picker select{position:absolute;inset:-5px 0;width:100%;height:calc(100% + 10px);font-size:16px;margin:0;opacity:0}
 .picker:focus-within{outline:2px solid #3275b7;outline-offset:2px}
-@media(hover:hover){.picker:hover{background:#f3f4f3;border-color:#b9bbbb}}
-.card .reason{line-height:1.68;letter-spacing:0;color:#4a4e51;overflow-wrap:anywhere;min-height:0}
-.card .prices{padding:16px 0 15px}
-.columns .identity{margin-top:14px;border-top:1px solid #dededa;padding-top:12px;overflow-wrap:anywhere}
-.columns .change{font-size:13px;color:var(--green);margin-top:9px;display:flex;align-items:center;gap:5px}
-.columns .change .ico{width:15px;height:15px}
-.columns .brands{margin:8px 0 9px}
-.columns .brands a>span:first-child{min-width:0;overflow-wrap:anywhere}
-.columns .brands .money{flex-shrink:0}
-.topline h3{overflow-wrap:anywhere;text-wrap:pretty}
-@media(max-width:760px){
- .comparisons{border-top:1px solid #dcdedb;padding-top:15px}
- .columns .identity{margin-top:9px;border:0;padding-top:0}
+.why{grid-area:why;align-self:end;min-width:0}
+.reason{color:var(--copy);font-size:15px;line-height:1.62;text-wrap:pretty;overflow-wrap:anywhere}
+.expand{grid-area:expand;align-self:start;justify-self:start;gap:4px;font-size:13px;font-weight:550;color:#5a6468;min-height:36px}
+.expand .ico{transition:transform .16s}
+.expand[aria-expanded=true] .ico,.fold .ico{transform:rotate(180deg)}
+.expand[aria-expanded=true]{color:var(--red)}
+.prices{grid-area:prices;align-self:end;line-height:1.4;padding-bottom:6px}
+.prices dd{white-space:nowrap;font-size:18px;font-weight:580;letter-spacing:-.02em}
+.prices dd span{font-size:.8em;margin-right:1px}
+.prices div:first-child dd{font-size:21px;font-weight:700}
+.prices div:last-child dd{color:var(--sub);font-weight:450}
+.deal .prices div:first-child dd{color:var(--red)}
+.chips{grid-area:chips;align-self:start;justify-content:flex-start;gap:9px;flex-wrap:wrap;padding:5px 0 0 12px;min-height:30px;line-height:1.45}
+.verdict{font-size:13px;padding:3px 7px;gap:4px;border-radius:4px;font-weight:620;white-space:nowrap;flex:none}
+.verdict i{display:grid;place-items:center}
+.verdict .ico{height:14px;width:14px;stroke-width:2.1}
+.regular .verdict{color:var(--green);background:#eaf5ee}
+.regular .verdict .ico{stroke-width:2.5}
+.deal .verdict{color:#b32924;background:#fdf0ee}
+.hold .verdict{color:var(--amber);background:#fbf3e2}
+.scope{font-size:12.5px;color:var(--sub)}
+.shop{grid-area:shop;justify-self:end;justify-content:center;gap:5px;border-radius:6px;min-height:39px;width:100%;font-size:14px;font-weight:600;border:1px solid #cfd5d6;background:white;transition:color .15s,background .15s}
+.shop .ico{height:15px;width:15px;stroke-width:2}
+.details{position:relative;scroll-margin-top:8px;margin:0 0 15px}
+.inner{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0 5%;background:var(--paper);border-radius:7px;padding:23px 52px 22px 25px}
+.inner h3{margin-bottom:7px;font-size:16px;line-height:1.55}
+.inner p{font-size:14.5px;line-height:1.76;color:var(--copy);text-wrap:pretty}
+.inner .fine{font-size:13px;color:var(--sub);line-height:1.65;overflow-wrap:anywhere}
+.codes{margin-top:12px;padding-top:12px;border-top:1px solid #dde1e1}
+.inner .change{color:var(--green);font-size:13px;gap:6px;margin-top:10px}
+.inner .change .ico{width:14px}
+.brands{margin:7px 0}
+.brands li+li{border-top:1px solid #e0e4e5}
+.brands a{gap:12px;padding:10px 2px;border-radius:4px}
+.brands a>span:first-child{min-width:0;overflow-wrap:anywhere}
+.brands a .ico{width:16px;height:16px}
+.brands strong{font-size:14.5px;font-weight:640}
+.brands .money{margin-left:auto;flex:none;text-align:right;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.brands small{display:block;font-size:13px;font-weight:400;line-height:1.55;color:#535c61}
+.brands .money small{font-size:12px}
+.close{position:absolute;top:10px;right:9px;justify-content:center;width:36px;height:36px;border-radius:50%}
+.fold{display:none;justify-content:center;gap:5px;color:var(--sub);min-height:41px;font-size:14px}
+footer{color:var(--sub);font-size:13px;line-height:1.85;margin:22px auto 38px}
+footer a,noscript a{text-decoration:underline;text-underline-offset:3px}
+noscript li{border-bottom:1px solid var(--rule);padding:14px 0;line-height:1.7}
+@media(hover:hover){
+ .categories a:hover,.expand:hover,.info summary:hover,.close:hover,footer a:hover{color:var(--red)}
+ .picker:hover{background:#f8fafa;border-color:#b9bfc0}
+ .shop:hover{color:#fff;background:var(--ink);border-color:var(--ink)}
+ .brands a:hover,.close:hover{background:#fff}
+ .visual img{transition:transform .2s}
+ .visual a:hover img{transform:scale(1.026)}
 }
-@media(max-width:639px){
- .card h2{font-size:21px;margin-top:13px}
- .whyline{min-height:39px;margin-bottom:3px}
- .whyline:not(:has(select)){min-height:31px}
- .whyline h3{font-size:14.5px}
- .picker{font-size:14px;min-height:34px}
- .card .prices{padding:14px 0 13px}
- .columns .fine{font-size:12.5px}
+@media(max-width:1160px){
+ :root{--thumb:85px;--name:185px;--money:265px;--gutter:17px;--action:72px}
+ .wrap{width:94%}
+ .currency{display:none}
+ .item h2{font-size:18px}
+ .reason{font-size:14.5px}
+ .mast-row{gap:17px}
+ h1{font-size:20px}
+ h1 span{font-size:24px;margin-right:8px}
+ .brand{width:34px;height:34px}
+ .categories{gap:15px}
+ .chips{padding-left:7px}
 }
-@media(max-width:380px){
- .card h2{font-size:19px}
- .picker{font-size:12px;padding:5px 6px 5px 8px;gap:3px}
- .whyline h3{font-size:14px}
- .columns .brands .money small{font-size:11px}
+@media(max-width:1049px){
+ :root{--cap:60px;--nav:46px;--bar:calc(var(--nav) + var(--cap));--sticky:calc(var(--nav) + var(--legend));--legend:39px}
+ .mast{top:calc(-1 * var(--cap))}
+ .mast-row{display:grid;grid-template-columns:1fr auto;grid-template-rows:var(--cap) var(--nav);grid-template-areas:"brand date" "nav nav";gap:0}
+ h1{grid-area:brand}
+ .categories{grid-area:nav;justify-content:flex-start;gap:clamp(18px,4.1vw,40px);border-top:1px solid var(--rule)}
+ .categories a{padding:0 3px}
+ .info{grid-area:date}
+ .method{right:0}
+ .prices dd{font-size:17px}
+ .prices div:first-child dd{font-size:19px}
+ .inner{gap:0 4%;padding-left:20px}
 }
-@media print{.picker{border:0;background:none}.picker .ico,.picker select{display:none}}
+@media(min-width:820px) and (max-width:989px){
+ :root{--thumb:76px;--name:151px;--money:231px;--action:62px;--gutter:13px}
+ .item h2{font-size:16.5px}
+ .reason{font-size:14px;line-height:1.55}
+ .row{grid-template-rows:auto auto}
+ .visual{aspect-ratio:.75}
+ .chips{padding-left:2px;gap:6px}
+ .prices,.price-labels{column-gap:4px}
+ .legend,.scope{font-size:12px}
+ .verdict{font-size:12px}
+ .picker{font-size:12px;gap:5px}
+ .shop{gap:3px;font-size:13px}
+}
+@media(max-width:819px){
+ :root{--legend:0px;--thumb:102px;--action:79px;--gutter:18px}
+ .wrap{width:min(92%,718px)}
+ .legend{display:none}
+ .mast{border-bottom:1px solid var(--rule)}
+ .categories{justify-content:space-between;gap:7px}
+ .categories a{padding:0 2px}
+ .row{grid-template-columns:var(--thumb) minmax(0,1fr) var(--action);grid-template-areas:"image item item" "image chips chips" "image why why" "expand why why" "prices prices shop";grid-template-rows:auto auto 1fr auto auto;row-gap:0;padding:17px 0}
+ .visual{align-self:start;aspect-ratio:.785}
+ .item{flex-direction:row;flex-wrap:wrap;align-self:start;align-items:center;gap:6px 12px}
+ .item h2{font-size:19px;line-height:1.38}
+ .chips{padding:7px 0;gap:8px;min-height:0}
+ .verdict{padding:2px 6px;font-size:12px}
+ .scope{font-size:12.5px}
+ .why{align-self:start}
+ .why h3,.prices dt{clip-path:none;position:static;overflow:visible;width:auto;height:auto;white-space:normal}
+ .why h3{display:inline;font-weight:650;font-size:14px;line-height:1.58}
+ .why h3:after{content:"";display:inline-block;width:1px;height:.8em;background:#b8bdbf;margin:0 .55em;vertical-align:-.015em}
+ .reason{display:inline;line-height:1.6;font-size:14.5px}
+ .expand{align-self:start;justify-self:center;min-height:36px;font-size:13px;gap:3px}
+ .prices{text-align:left;grid-template-columns:1.04fr 1.08fr .88fr;gap:7px;padding:0;margin-top:13px;align-self:center}
+ .prices dt{font-size:12.5px;font-weight:450;color:var(--sub);line-height:1.5;white-space:nowrap}
+ .prices dd,.prices div:first-child dd{font-size:19px;line-height:1.42;margin-top:2px}
+ .prices dd span{font-size:.8em}
+ .shop{min-height:41px;margin-top:13px}
+ .fold{display:flex;grid-column:1/-1;margin-top:7px}
+ .inner{grid-template-columns:1fr;gap:0;padding:17px 20px 7px}
+ .inner h3{font-size:16px}
+ .inner .codes{border-top:none;padding-top:0;margin-top:8px}
+ .inner .comparisons{padding-top:14px;border-top:1px solid #dde1e1;margin-top:16px}
+}
+@media(min-width:500px) and (max-width:819px){
+ :root{--thumb:95px;--action:76px}
+ .row{grid-template-areas:"image item item" "image chips chips" "image why why" "expand prices shop";grid-template-rows:auto auto 1fr auto}
+ .why{padding-bottom:3px}
+ .expand{align-self:center;margin-top:10px}
+ .prices{margin-top:6px}
+ .shop{margin-top:6px}
+ .item h2{font-size:18px}
+ .picker{min-height:28px}
+}
+@media(max-width:640px){
+ :root{--gutter:14px;--action:76px;--thumb:clamp(86px,24vw,102px)}
+ .wrap{width:calc(100% - 36px)}
+ .categories{margin:0 -5px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0}
+ .categories a{padding:0;font-size:15px}
+ .categories small{display:none}
+ .categories a[aria-current]:after{width:74%;max-width:48px;left:50%;transform:translateX(-50%)}
+ .brand{width:30px;height:30px;margin-right:5px}
+ h1{font-size:18px;letter-spacing:.01em}
+ h1 span{font-size:21px;margin-right:7px}
+ .info summary{gap:5px;font-size:12px}
+ .info summary .ico{width:16px;height:16px}
+ .info summary time{font-size:12px}
+ .info summary span{display:none}
+ .info time:after{content:"查核";margin-left:4px;font-size:12px;color:var(--sub);font-weight:460}
+ .item{gap:6px 8px}
+ .item h2{font-size:18px}
+ .picker{min-height:29px;padding:3px 6px 3px 8px;font-size:12.5px;gap:5px}
+ .why h3,.reason{font-size:14px}
+ .row{padding:17px 0 16px}
+ .expand{font-size:12.5px;min-height:39px;gap:2px}
+ .expand .ico{width:14px;height:14px}
+ .prices{margin-top:10px}
+ .shop{margin-top:10px}
+ .inner{padding-inline:16px}
+ footer{font-size:12px;margin:17px auto 28px}
+}
+@media(max-width:379px){
+ :root{--gutter:10px;--thumb:80px;--action:63px;--cap:54px;--nav:44px}
+ .wrap{width:calc(100% - 26px)}
+ .categories a{font-size:14px}
+ .brand{width:26px;height:26px;margin-right:4px}
+ h1{font-size:16px}
+ h1 span{font-size:19px;margin-right:6px}
+ .info time:after{content:""}
+ .item h2{font-size:16.5px}
+ .chips{gap:4px 6px}
+ .scope{font-size:12px}
+ .expand{font-size:12px}
+ .why h3,.reason{font-size:13.5px}
+ .shop{font-size:13px;gap:3px}
+ .prices dt{font-size:12px}
+ .prices dd,.prices div:first-child dd{font-size:17px}
+ .prices{gap:5px}
+ .inner{padding-inline:13px}
+ .brands a{gap:6px}
+ .brands .money small{font-size:11.5px}
+ .brands small{font-size:12px}
+}
+@media(min-width:820px){
+ .item{align-self:center}
+ .why{padding-top:1px}
+ .prices,.why{align-self:end}
+ .chips,.expand{align-self:start}
+ .chips{max-width:100%}
+ .chips .verdict{min-width:82px;justify-content:center}
+}
+@media(min-width:500px) and (max-width:640px){
+ .prices{margin-top:7px;gap:6px}
+ .shop{margin-top:7px}
+ .prices dt{font-size:12px}
+ .prices dd,.prices div:first-child dd{font-size:17px}
+ :root{--gutter:14px;--action:70px;--thumb:92px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.visual a:hover img{transform:none}}
+@media print{
+ .mast{position:static}.info,.categories,.shop,.expand,.fold,.close{display:none}
+ .mast-row{height:48px;display:flex}
+ .card{break-inside:avoid}
+ .wrap{width:100%}
+}
 </style>
 </head>
 <body>
@@ -321,23 +301,41 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
  <symbol id="shirt" viewBox="0 0 24 24"><path d="M9 3c0 3.5 6 3.5 6 0l3 1 4 4-3.8 3.8L17 11v10H7V11l-1.2.8L2 8l4-4 3-1Z"/></symbol>
 </svg>
 <div class="wrap">
-<header>
- <h1><svg class="brand" viewBox="0 0 40 38" aria-hidden="true"><path fill="#9e191b" d="M7 22h25v12H7z"/><path fill="#e32924" d="M2.5 6.5 28 2l5 29-25.7 4.5z"/><g transform="rotate(-10 17 19)" fill="none" stroke="white"><path d="M10 9v18h15" stroke-width="2.4"/><path d="M14 9v14h11" stroke-width="1.25" stroke-dasharray="2 2"/></g></svg><span>UNIQLO</span>男裝精選</h1>
- <nav class="categories" id="categories" aria-label="商品分類" hidden></nav>
- <div class="stamp"><svg class="ico" aria-hidden="true"><use href="#cal"/></svg><span>價格查核</span><time datetime="2026-12-30">2026.12.30</time><i></i><span>NT$</span></div>
+<header class="mast">
+ <div class="mast-row">
+  <h1><svg class="brand" viewBox="0 0 40 38" aria-hidden="true"><path fill="#9e191b" d="M7 22h25v12H7z"/><path fill="#e32924" d="M2.5 6.5 28 2l5 29-25.7 4.5z"/><g transform="rotate(-10 17 19)" fill="none" stroke="white"><path d="M10 9v18h15" stroke-width="2.4"/><path d="M14 9v14h11" stroke-width="1.25" stroke-dasharray="2 2"/></g></svg><span>UNIQLO</span>男裝精選</h1>
+  <nav class="categories" id="categories" aria-label="商品分類" hidden></nav>
+  <details class="info" id="updates">
+   <summary aria-label="價格查核日期與更新方式"><span class="currency">NT$</span><span>價格查核</span><time datetime="2026-12-30">2026.12.30</time><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M12 11v5m0-9v.4" stroke-width="2.15"/></svg></summary>
+   <div class="method">
+    <button class="close" type="button" aria-label="關閉更新說明"><svg class="ico" aria-hidden="true"><use href="#x"/></svg></button>
+    <h2>資料怎麼更新？</h2>
+    <p>人工核對UNIQLO台灣官網的款式、色號與價格，再更新這份清單。沒有固定更新時間，重新整理也只會看到上次查核的價格。</p>
+    <p><b>建議入手價</b>每組至少找兩個品牌的同類商品，比較用料、機能和售價後估算。</p>
+    <p><b>限時優惠</b>到期後依台灣時間改標「優惠已結束」，保留查核價。最新售價和庫存請看官網。</p>
+   </div>
+  </details>
+ </div>
+ <div class="legend layout" aria-hidden="true">
+  <span class="item-label">商品與款式</span>
+  <span class="why-label">為什麼值得買</span>
+  <div class="price-labels"><span>最近查核價</span><span>建議入手價</span><span>原價</span></div>
+  
+ </div>
 </header>
 <main aria-label="台灣男裝推薦商品">
-<p class="sr-only" id="result-count" role="status" aria-atomic="true"></p>
-<div class="rack" id="rack"></div>
+ <p class="sr-only" id="result-count" role="status" aria-atomic="true"></p>
+ <div class="rack" id="rack"></div>
 <noscript><p>此清單顯示各組第一個款式，啟用JavaScript可切換其他款式與分類。</p><ul><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054856">喀什米爾毛衣 · 圓領</a><p>為什麼值得買 · 同樣是純喀什米爾圓領，原價就比PROGA特價少590元。想要細柔手感，這件不用等折扣。</p><p>查核價2,490元 · 建議入手價2,990元 · 原價2,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054764">美麗諾羊毛衫 · 圓領</a><p>為什麼值得買 · 約19.5微米的純美麗諾羊毛，防起毛球又能機洗。想常穿、少跑洗衣店，這款最實用。</p><p>查核價790元 · 建議入手價990元 · 原價990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055259">Miracle Air西裝長褲 · 一般長・35棕</a><p>為什麼值得買 · 褲身有彈性又快乾，腰裡和口袋也透氣。棕色特價比lativ零碼西裝九分褲再省100元。</p><p>查核價390元 · 建議入手價390元 · 原價1,290元，部分腰圍</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055016">可攜式防曬連帽外套 · 原色、綠、藍</a><p>為什麼值得買 · 標示UPF50+，能擋小雨，還附收納袋。lativ收納款標示UPF40+，想要更高防曬係數再加價。</p><p>查核價790元 · 建議入手價790元 · 原價1,290元，部分尺寸</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054519">HEATTECH超極暖圓領長袖</a><p>為什麼值得買 · 內刷毛款比極暖棉款多100元，保暖度從一般HEATTECH的1.5倍提高到約2.25倍。</p><p>查核價690元 · 建議入手價690元 · 原價890元，限定至12/31</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052800">SUPIMA COTTON短袖T恤</a><p>為什麼值得買 · 單買一件純Supima棉T恤，比H&amp;M省109元、比Next省150元。想試滑順的棉料，買一件就划算。</p><p>查核價590元 · 建議入手價590元 · 原價590元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055049">輕量防風羽絨外套</a><p>為什麼值得買 · 同樣含九成羽絨，只比lativ極輕款活動價多100元，就有防風薄膜和750+蓬鬆度的羽絨。</p><p>查核價1,490元 · 建議入手價1,490元 · 原價2,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055352">3D美麗諾混紡針織衫 · 高領</a><p>為什麼值得買 · 肩膀到袖子少了接縫摩擦，還含30%美麗諾羊毛。比lativ的28%羊毛高領活動價省200元。</p><p>查核價390元 · 建議入手價490元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053408">特級亞麻長袖襯衫 · 素面・多色</a><p>為什麼值得買 · 歐洲種植的純亞麻，乾爽又有自然光澤。同為純亞麻長袖，比H&amp;M省209元、比無印良品省300元。</p><p>查核價1,290元 · 建議入手價1,290元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055567">赤耳直筒牛仔褲 · 水洗・490537</a><p>為什麼值得買 · 反摺褲腳就能看到赤耳布邊。想買純棉赤耳牛仔褲，這款比4PM特價省1,244元。</p><p>查核價1,290元 · 建議入手價1,290元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053325">AIRism抗異味網眼V領內衣</a><p>為什麼值得買 · V領配無接縫設計，隔著襯衫較少看到內衣輪廓。網眼布還有消臭加工，單件比ADISI省300元。</p><p>查核價390元 · 建議入手價390元 · 原價390元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055126">羊毛喀什米爾徹斯特大衣</a><p>為什麼值得買 · 表布有90%羊毛、10%喀什米爾。特價比無印良品的六成羊毛外套多500元，重視用料才值得加價。</p><p>查核價3,490元 · 建議入手價3,490元 · 原價4,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052351">PUFFTECH輕暖連帽外套</a><p>為什麼值得買 · 雙層布直接織出夾層，少了容易灌風的縫孔。特價比無印良品鋪棉防風款省700元。</p><p>查核價1,290元 · 建議入手價1,290元 · 原價1,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054062">Miracle Air西裝外套</a><p>為什麼值得買 · 縱橫都有彈性，流汗後乾得快，回家還能機洗。常穿西裝的人可以少跑幾趟洗衣店。</p><p>查核價1,990元 · 建議入手價1,990元 · 原價1,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055701">AIRism棉質圓領短T · 63藍</a><p>為什麼值得買 · 棉質手感加上涼感和消臭加工。選63藍，單買一件比lativ兩件組的平均單價還省40元。</p><p>查核價290元 · 建議入手價290元 · 原價390元，部分尺寸</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055232">刷毛喀什米爾開襟外套</a><p>為什麼值得買 · 100%喀什米爾做出蓬鬆的長毛感。特價比PROGA純喀什米爾開襟款省990元，要預留乾洗費。</p><p>查核價2,990元 · 建議入手價2,990元 · 原價3,990元，男女適穿・預選色S、L</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055115">HEATTECH超極暖緊身褲</a><p>為什麼值得買 · 內側密刷毛，彈性織法方便屈膝。保暖度約為一般HEATTECH的2.25倍，特價單買比WIWI省109元。</p><p>查核價690元 · 建議入手價690元 · 原價890元，限定至12/31</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054850">防風無縫羽絨連帽外套</a><p>為什麼值得買 · 和迪卡儂TREK 500只差9元。前襟用防水拉鍊，衣身減少縫孔，風大時較不容易灌風。</p><p>查核價2,990元 · 建議入手價2,990元 · 原價3,490元，限定至12/31</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053214">可機洗針織POLO衫 · 素面</a><p>為什麼值得買 · 棉和木代爾織出滑順手感，裝洗衣袋就能機洗。查核時比H&amp;M針織POLO衫特價少360元。</p><p>查核價390元 · 建議入手價590元 · 原價790元，部分尺寸</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053341">DRY-EX無側縫運動短T</a><p>為什麼值得買 · 腋下透氣，側腰沒有縫線，袖口和下襬也平整。跑步時容易磨到皮膚，這些細節特別有用。</p><p>查核價390元 · 建議入手價390元 · 原價590元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055241">羊毛混紡針織西裝外套</a><p>為什麼值得買 · 含88%羊毛，前片挺、袖背較薄。比lativ棉混紡針織西裝原價多200元，喜歡羊毛質感可以選這件。</p><p>查核價1,490元 · 建議入手價1,490元 · 原價2,490元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000056018">HEATTECH極暖喀什米爾混紡上衣 · 高領・橄欖綠／深紫</a><p>為什麼值得買 · 薄薄的九分袖內搭含9%喀什米爾，手感滑順。高領特價比NET的10%混紡翻領款省109元。</p><p>查核價490元 · 建議入手價490元 · 原價690元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055130">羊毛混紡短大衣</a><p>為什麼值得買 · 表布含33%羊毛，短版方便活動。這次降價後，比含17%到23%羊毛的NET款低509元。</p><p>查核價1,490元 · 建議入手價1,490元 · 原價2,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054679">DRY-EX網眼POLO衫 · 素面・灰黃綠</a><p>為什麼值得買 · 特價和lativ快乾網眼款同價，袖口和下襬還做了無縫收邊。穿POLO容易磨手臂的人值得試。</p><p>查核價290元 · 建議入手價290元 · 原價790元，預選色XS–XL</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055316">特級彈性長褲 · 57橄欖綠</a><p>為什麼值得買 · 彈性尼龍有挺度，碰上小雨能撥水。橄欖綠零碼價比lativ彈性長褲活動價少100元。</p><p>查核價390元 · 建議入手價390元 · 原價1,290元，僅XS、S</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054868">PUFFTECH兩穿領輕暖背心</a><p>為什麼值得買 · 領口往內一扣，圓領就變成V領。穿在外套裡能藏起領邊，脫下來還能收成一小包。</p><p>查核價990元 · 建議入手價990元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055214">Hybrid羽絨連帽外套</a><p>為什麼值得買 · 羽絨和吸濕發熱填料分區配置，背部留有透氣結構。走路時背部容易悶熱，可以優先選它。</p><p>查核價2,990元 · 建議入手價2,990元 · 原價3,490元，限定至12/31</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054452">AIRism棉質網眼POLO衫 · 彩色・482302</a><p>為什麼值得買 · 網眼布有棉質觸感，穿上有涼感。指定色比H&amp;M和無印良品的涼感POLO衫至少省259元。</p><p>查核價390元 · 建議入手價390元 · 原價790元，部分尺寸</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055281">小羊毛針織衫 · 圖紋圓領</a><p>為什麼值得買 · 想要圖紋和蓬鬆手感，特價能買到100%羊毛，比無印良品純羊毛圓領便宜162元。要能接受手洗。</p><p>查核價790元 · 建議入手價790元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055163">純棉寬版牛仔褲 · 01米白</a><p>為什麼值得買 · 純棉布料能撐出寬直的褲管。米白特價若有合適腰圍，比lativ同為純棉的寬版褲省200元。</p><p>查核價390元 · 建議入手價390元 · 原價790元，34、35、36、40吋</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055703">AIRism棉質圓領長T · 指定色・486102</a><p>為什麼值得買 · 看起來像棉T，穿上有涼感，流汗後也較快乾。指定色花一般棉長袖的預算就能買到。</p><p>查核價290元 · 建議入手價290元 · 原價590元，預選色XS–XL</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055319">合身彈性卡其褲 · 29深橘</a><p>為什麼值得買 · 棉包覆聚酯纖維，坐久比較不容易皺。若能接受深橘色，特價比NET合身彈性褲便宜169元。</p><p>查核價390元 · 建議入手價390元 · 原價1,290元，部分腰圍</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055356">DRY-EX網眼運動短T · 素面・56橄欖綠</a><p>為什麼值得買 · 網眼集中在腋下和背中央，袖口與下襬少了凸起縫線。指定色比H&amp;M運動網布短T少109元。</p><p>查核價390元 · 建議入手價390元 · 原價590元，XS、S、3XL</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055314">特級極輕羽絨外套</a><p>為什麼值得買 · L號約220克，750+羽絨能收進快拆袋。lativ也有防靜電設計，等價差縮到100元再買。</p><p>查核價1,690元 · 建議入手價1,490元 · 原價1,990元，限定至12/31</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053769">防潑水多口袋機能短褲 · 素面</a><p>為什麼值得買 · 快扣腰帶好調，拉鍊口袋能收好鑰匙，布面還能擋小雨。特價比迪卡儂NH500少259元。</p><p>查核價390元 · 建議入手價390元 · 原價790元，預選色XS、S</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054723">PUFFTECH中空纖維外套 · 連帽</a><p>為什麼值得買 · 中空纖維在潮濕時仍能保暖，手洗後比羽絨快乾。連帽款等降到與lativ防水鋪棉款同價再買。</p><p>查核價1,690元 · 建議入手價1,490元 · 原價1,990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053783">DRY抗皺舒適短袖襯衫 · 條紋・63藍</a><p>為什麼值得買 · 快乾針織布配彈性縫線，伸手活動更自在。特價比lativ商務短袖活動價至少省109元。</p><p>查核價290元 · 建議入手價290元 · 原價990元，僅XS、S</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053274">DRY-EX防曬連帽外套 · 素面</a><p>為什麼值得買 · UPF50+搭配雙向彈性網眼布，流汗時能透氣。等到只比lativ的UPF40+款多100元再買。</p><p>查核價990元 · 建議入手價790元 · 原價990元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055219">Hybrid羽絨大衣</a><p>為什麼值得買 · 長版能多遮一截，背部留有透氣結構，帽子也可拆。遊遍天下中長版更便宜，等兩款價差縮小再買。</p><p>查核價3,490元 · 建議入手價2,990元 · 原價3,990元，預選色XS、L、XL</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000053311">亞麻混紡休閒短褲</a><p>為什麼值得買 · 主布含34%亞麻，保留麻的自然紋理，又有棉的柔軟。小尺寸特價比H&amp;M亞麻混紡款省509元。</p><p>查核價390元 · 建議入手價390元 · 原價590元，預選色XS、S</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000052975">特級抗皺針織彈性襯衫</a><p>為什麼值得買 · 比lativ純棉防皺襯衫活動價多40元，就同時有針織彈性、快乾和抗皺。適合常走動又容易流汗的人。</p><p>查核價590元 · 建議入手價590元 · 原價1,290元，僅XS、S</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055030">喀什米爾圍巾</a><p>為什麼值得買 · 純喀什米爾做成小尺寸，圍起來輕巧。原價就比BANNIES’同材質窄版特價少1,014元。</p><p>查核價1,490元 · 建議入手價1,690元 · 原價1,690元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055521">義大利牛皮無孔皮帶 · 滑扣・489597</a><p>為什麼值得買 · 托斯卡尼鞣製牛皮配無孔滑扣，飯後也能微調鬆緊。比RED TORNADO義大利牛皮無孔款省990元。</p><p>查核價890元 · 建議入手價890元 · 原價890元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055006">喀什米爾針織毛帽</a><p>為什麼值得買 · 帽身是純喀什米爾，帽口有彈性，戴起來更服貼。即使原價也比H&amp;M純喀什米爾毛帽標價少509元。</p><p>查核價990元 · 建議入手價1,290元 · 原價1,290元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000054861">HEATTECH防風鋪棉手套</a><p>為什麼值得買 · 手背鋪棉、內側有防風膜，滑手機也不用脫下。特價比SNOW TRAVEL防風觸控款便宜400元。</p><p>查核價390元 · 建議入手價390元 · 原價590元</p></li><li><a href="https://www.uniqlo.com/tw/zh_TW/product-detail.html?productCode=u0000000055290">羊毛喀什米爾混紡毛帽</a><p>為什麼值得買 · 帽身以85%羊毛搭配15%喀什米爾。降價後比UQ帽身純喀什米爾款省400元，重視預算就選它。</p><p>查核價590元 · 建議入手價590元 · 原價990元</p></li></ul></noscript>
 </main>
 <footer>
- <p>從<a href="https://www.uniqlo.com/tw/zh_TW/c/all_men.html" target="_blank" rel="noopener noreferrer">UNIQLO台灣男裝</a>與男女適穿商品中，每組對照至少兩個品牌，選出用料、機能或價格有優勢的款式。建議入手價為編輯判斷。</p>
- <p>2026年12月30日查核，金額為新台幣。尺寸提示依當時預選色，售價與庫存以各官網為準。商品圖片來自UNIQLO台灣，本頁為獨立整理。</p>
+ <p>依<a href="https://www.uniqlo.com/tw/zh_TW/c/all_men.html" target="_blank" rel="noopener noreferrer">UNIQLO台灣男裝</a>及男女適穿商品整理。每組對照至少兩個他牌，選出用料、機能或價格有優勢的款式。建議入手價為編輯判斷。</p>
+ <p>2026年12月30日人工查核，金額為新台幣。尺寸提示依當時預選色，最新售價與庫存以各官網為準。商品圖片來自UNIQLO台灣，本頁為獨立整理。</p>
 </footer>
 </div>
 <script type="application/json" id="selections">{"cards":[{"t":"喀什米爾毛衣","group":"knitwear","why":"同樣是純喀什米爾圓領，原價就比PROGA特價少590元。想要細柔手感，這件不用等折扣。","care":"100%喀什米爾，已做防起毛球加工。常背包仍要留意肩膀摩擦。30°C輕柔手洗或乾洗，不可烘乾。","note":"織法和用紗量會影響厚薄。圓領和高領能找到相同領型比較，半開襟僅對照材質。","b":["cash0","cash","cashhigh"],"v":[{"k":"54856","sku":"486074","price":2490,"orig":2990,"target":2990,"name":"圓領","channel":"指定店舖"},{"k":"55002","sku":"486076","price":2490,"orig":2990,"target":2990,"name":"高領","channel":"台北旗艦店與網路","why":"100%喀什米爾織成貼頸的高領，能手洗。即使原價也比無印良品的純喀什米爾高領特價省484元。"},{"k":"55003","sku":"486077","price":2490,"orig":2990,"target":2990,"name":"半開襟","channel":"台北旗艦店與網路","why":"三種領型同價，半開襟也用100%喀什米爾。想隨時調整領口鬆緊，選這款不用多花錢。"}]},{"t":"美麗諾羊毛衫","group":"knitwear","why":"約19.5微米的純美麗諾羊毛，防起毛球又能機洗。想常穿、少跑洗衣店，這款最實用。","care":"兩款都是100%美麗諾羊毛，經防起毛球處理。用中性洗劑，翻面放入洗衣袋，用40°C弱水流洗，整形後晾乾，不可烘乾。","note":"圓領原價只比無印良品純羊毛特價高38元。lativ的V領更便宜，羊毛占28%。","b":["wool","crew2","l74633"],"v":[{"k":"54764","sku":"486058","price":790,"orig":990,"target":990,"name":"圓領"},{"k":"54907","sku":"486063","price":790,"orig":990,"target":990,"name":"V領","alert":"預選色M、XL","why":"細約19.5微米的純美麗諾，能機洗又有防起毛球加工。查核時比lativ的28%羊毛V領活動價多240元。"}]},{"t":"Miracle Air西裝長褲","group":"pants","why":"褲身有彈性又快乾，腰裡和口袋也透氣。棕色特價比lativ零碼西裝九分褲再省100元。","care":"褲身為聚酯纖維，可用40°C弱水流洗，晾乾前先整理褲線。70、73等數字指腰圍公分數。褲長另分一般與稍長，選購前請核對內側褲長。","note":"lativ是九分褲，plain-me多了防潑水功能。這裡比較彈性上班褲的單件花費。","b":["suitpant","commute1"],"v":[{"k":"55259","sku":"482891","price":390,"orig":1290,"target":390,"name":"一般長・35棕","alert":"部分腰圍","color":"35","drop":200},{"k":"55257","sku":"482904","price":390,"orig":1290,"target":390,"name":"滑面一般長・37棕","alert":"部分腰圍","color":"37","drop":200},{"k":"55260","sku":"482890","price":390,"orig":1290,"target":390,"name":"稍長・35棕","channel":"網路獨家","alert":"腰圍73、76公分","color":"35","drop":200},{"k":"55258","sku":"482903","price":390,"orig":1290,"target":390,"name":"滑面稍長・37棕","channel":"網路獨家","alert":"腰圍73、76公分","color":"37","drop":200},{"k":"55856","sku":"482891／470551／490558","price":1290,"orig":1290,"target":390,"name":"一般長・其他色","why":"這組有灰、黑和海軍藍，與棕色共用貨號482891。想買基本色，等到接近棕色特價再入手。","tones":"04灰、05灰、08深灰、09黑、69海軍藍"},{"k":"55947","sku":"482904／470566／493117","price":1290,"orig":1290,"target":390,"name":"滑面一般長・其他色","why":"褲身有彈性又快乾，腰裡和口袋也透氣。目前比lativ西裝九分褲貴，等到與棕色特價款同價再買。","tones":"09黑、32米色、69海軍藍"},{"k":"55948","sku":"482890／470550／490556","price":1290,"orig":1290,"target":390,"name":"稍長・其他色","channel":"網路獨家","why":"褲身有彈性又快乾，腰裡和口袋也透氣。目前比lativ西裝九分褲貴，等到與棕色特價款同價再買。","tones":"04灰、05灰、08深灰、09黑、69海軍藍"},{"k":"53386","sku":"470565／482903","price":1290,"orig":1290,"target":390,"name":"滑面稍長・其他色","channel":"網路獨家","why":"褲身有彈性又快乾，腰裡和口袋也透氣。目前比lativ西裝九分褲貴，等到與棕色特價款同價再買。","tones":"09黑、32米色、69海軍藍"}],"focus":99},{"t":"可攜式防曬連帽外套","group":"outerwear","why":"標示UPF50+，能擋小雨，還附收納袋。lativ收納款標示UPF40+，想要更高防曬係數再加價。","care":"聚酯纖維布料採用東麗NANODESIGN，柔軟有彈性。內側掛環可固定收納袋。防潑水效果會隨使用減弱，遇大雨仍需雨具。40°C弱水流機洗，勿烘乾。","note":"一般防潑水風衣可選lativ。UV100兩款分別側重清涼和防潑水。","b":["l72303","uvs0","uvb3"],"v":[{"k":"55016","sku":"482210","price":790,"orig":1290,"target":790,"name":"原色、綠、藍","alert":"部分尺寸","tones":"30原色、54綠、65藍"},{"k":"55382","sku":"486164","price":790,"orig":1290,"target":790,"name":"17紅","color":"17"},{"k":"52702","sku":"478228／475031／470041／482210","price":1290,"orig":1290,"target":790,"name":"黑灰藍・482210","why":"UPF50+連帽外套能收小，也能防小雨。單價接近UV100，等到與指定色同價再買。","tones":"03灰、09黑、69海軍藍"},{"k":"54626","sku":"486164","price":1290,"orig":1290,"target":790,"name":"含橄欖綠・486164","why":"UPF50+連帽外套能收小，也能防小雨。單價接近UV100，等到與指定色同價再買。","tones":"03灰、09黑、57橄欖綠、69海軍藍"}]},{"t":"HEATTECH超極暖圓領長袖","group":"innerwear","why":"內刷毛款比極暖棉款多100元，保暖度從一般HEATTECH的1.5倍提高到約2.25倍。","care":"聚酯纖維、壓克力纖維、嫘縈與彈性纖維混紡，比例依批次而異。內刷毛能留住空氣，長時間待在暖氣房可能偏熱。40°C弱水流機洗，勿烘乾。","note":"倍數來自UQ同系列衣物熱阻值，無法直接比較他牌保暖度。WIWI任選兩件的平均價更低。","b":["therm5","heatW","thermW"],"v":[{"k":"54519","sku":"479525／469983／486882","price":690,"orig":890,"target":690,"end":"12/31"}]},{"t":"SUPIMA COTTON短袖T恤","group":"tops","why":"單買一件純Supima棉T恤，比H&M省109元、比Next省150元。想試滑順的棉料，買一件就划算。","care":"100%Supima棉，布面平滑，領口車線細緻。40°C機洗，不可乾洗或烘乾。","note":"Next合身款剪裁不同。若要三件黑色，Next組合折合每件約439元，更省。","b":["supi2","supa3","supa1"],"v":[{"k":"52800","sku":"475357／482297","price":590,"orig":590,"target":590}]},{"t":"輕量防風羽絨外套","group":"outerwear","why":"同樣含九成羽絨，只比lativ極輕款活動價多100元，就有防風薄膜和750+蓬鬆度的羽絨。","care":"尼龍表布配防風薄膜，下襬和袖口可以調整。衣身填充90%羽絨、10%羽毛，40°C手洗，勿烘乾。","note":"蓬鬆度測的是羽絨原料。要比較整件外套的保暖表現，還得考慮填充重量和剪裁。","b":["light","y5","l75099"],"v":[{"k":"55049","sku":"486177","price":1490,"orig":2990,"target":1490}]},{"t":"3D美麗諾混紡針織衫","group":"knitwear","why":"肩膀到袖子少了接縫摩擦，還含30%美麗諾羊毛。比lativ的28%羊毛高領活動價省200元。","care":"70%壓克力纖維與30%美麗諾羊毛。肩袖少縫線，標籤處仍有車縫。頸部容易刺癢，建議先試穿高領或改看中高領。30°C手洗，勿烘乾。","note":"lativ可對照羊毛比例，TRANZEND可對照一體成型織法。後者為純羊毛。","b":["l74634","threeD1","knitp"],"v":[{"k":"55352","sku":"491365","price":390,"orig":1290,"target":490,"name":"高領","tones":"07灰、64藍、69海軍藍","drop":200},{"k":"55353","sku":"491363","price":390,"orig":1290,"target":490,"name":"中高領","channel":"指定店舖","alert":"預選色M、L","why":"肩袖一體織成，減少接縫摩擦。30%美麗諾的中高領比lativ的28%羊毛高領活動價省200元。","drop":200},{"k":"55349","sku":"491360","price":390,"orig":1290,"target":490,"name":"長袖POLO","why":"30%美麗諾加上肩袖無縫織法，抬手時少了摩擦。比無印良品的棉混紡羅紋POLO衫省800元。","drop":200}]},{"t":"特級亞麻長袖襯衫","group":"tops","why":"歐洲種植的純亞麻，乾爽又有自然光澤。同為純亞麻長袖，比H&M省209元、比無印良品省300元。","care":"純亞麻透氣，容易出現自然摺痕。素面主款用40°C弱水流洗，熨燙時加墊布。其他款請先確認洗標。","note":"無印良品款另經水洗處理，初穿時的柔軟度可能不同。","b":["linen0","lin"],"v":[{"k":"53408","sku":"474504／482431","price":1290,"orig":1290,"target":1290,"name":"素面・多色","tones":"00白、09黑、30原色、38深棕、61藍、65藍、69海軍藍"},{"k":"53465","sku":"482434","price":1290,"orig":1290,"target":1290,"name":"條紋・多色","tones":"01米白、37棕、56橄欖綠"},{"k":"53450","sku":"485655","price":1290,"orig":1290,"target":1290,"name":"素面・12粉紅","alert":"僅S、M","color":"12"},{"k":"50684","sku":"474506","price":1290,"orig":1290,"target":1290,"name":"條紋・64藍","alert":"僅3XL","color":"64"}]},{"t":"赤耳直筒牛仔褲","group":"pants","why":"反摺褲腳就能看到赤耳布邊。想買純棉赤耳牛仔褲，這款比4PM特價省1,244元。","care":"褲身是100%棉，水洗後仍有挺度，布料本身沒有彈性纖維。兩款都有JW ANDERSON鈕扣。40°C機洗，勿烘乾。","note":"布重和染色各有差異，赤耳本身無法保證更耐穿。只需要純棉直筒褲，lativ更省。","b":["jean","selv","selv0"],"v":[{"k":"55567","sku":"488684／490537","price":1290,"orig":1290,"target":1290,"name":"水洗・490537"},{"k":"53782","sku":"485737","price":1290,"orig":1290,"target":1290,"name":"水洗・485737","color":"69"}],"focus":99},{"t":"AIRism抗異味網眼V領內衣","group":"innerwear","why":"V領配無接縫設計，隔著襯衫較少看到內衣輪廓。網眼布還有消臭加工，單件比ADISI省300元。","care":"86%尼龍、14%彈性纖維。貼身網眼布適合當內層，V領能減少露出領邊的機會。40°C弱水流機洗，勿烘乾。","note":"只要涼感，lativ就夠用。ADISI和EPOCA同為排汗V領內衣，材質和剪裁各異。","b":["inV","meshA","meshB"],"v":[{"k":"53325","sku":"490754／482531","price":390,"orig":390,"target":390}]},{"t":"羊毛喀什米爾徹斯特大衣","group":"outerwear","why":"表布有90%羊毛、10%喀什米爾。特價比無印良品的六成羊毛外套多500元，重視用料才值得加價。","care":"兩種羊毛都在表布，內裡與口袋布為聚酯纖維。領片較寬，雙釦版型有疊穿空間。需乾洗，不能機洗或烘乾。","note":"UNITED ARROWS表布比例相同，內裡和剪裁不同。無印良品則是雙面織款。","b":["wcoat","coat1"],"v":[{"k":"55126","sku":"491375","price":3490,"orig":4990,"target":3490,"channel":"台北旗艦店與網路"}]},{"t":"PUFFTECH輕暖連帽外套","group":"outerwear","why":"雙層布直接織出夾層，少了容易灌風的縫孔。特價比無印良品鋪棉防風款省700元。","care":"表布及填充物皆為聚酯纖維。雙層交織可減少縫孔，表面能擋小雨。用40°C水手洗，不可烘乾。","note":"lativ多了防水薄膜與接縫壓膠。若需要長時間淋雨時的防護，應另選防水款。","b":["l70657","y8"],"v":[{"k":"52351","sku":"470118／478268","price":1290,"orig":1990,"target":1290}]},{"t":"Miracle Air西裝外套","group":"outerwear","why":"縱橫都有彈性，流汗後乾得快，回家還能機洗。常穿西裝的人可以少跑幾趟洗衣店。","care":"東麗共同開發的聚酯纖維面料，縱向、橫向都能伸展。請翻面裝袋，用40°C弱水流洗。相似名稱的手洗款不適用這套保養方式。","note":"lativ棉混紡針織款也有彈性，單價更低。plain-me的強項是防潑水。","b":["l74822","lug0"],"v":[{"k":"54062","sku":"482223／475016／464003／489892／489888／488286","price":1990,"orig":1990,"target":1990}]},{"t":"AIRism棉質圓領短T","group":"tops","why":"棉質手感加上涼感和消臭加工。選63藍，單買一件比lativ兩件組的平均單價還省40元。","care":"61%棉、33%聚酯纖維和6%彈性纖維。穿上時有涼感，流汗後也較乾爽。白色略透。可用40°C弱水流機洗。","note":"lativ與無印良品的對照款都是寬版，剪裁會影響穿起來的寬鬆感。","b":["coolwide","tee"],"v":[{"k":"55701","sku":"482522","price":290,"orig":390,"target":290,"name":"63藍","alert":"部分尺寸","color":"63"},{"k":"53331","sku":"474244／490746／482522","price":390,"orig":390,"target":290,"name":"基本色・482522","why":"有棉的手感和彈性，流汗後也能保持乾爽。現在比無印良品棉T貴40元，等到與63藍同價再買。","tones":"00白、07灰、09黑、69海軍藍"},{"k":"53083","sku":"482524","price":390,"orig":390,"target":290,"name":"基本色・482524","why":"有棉的手感和彈性，流汗後也能保持乾爽。現在比無印良品棉T貴40元，等到與63藍同價再買。","tones":"00白、07灰、09黑、69海軍藍"}]},{"t":"刷毛喀什米爾開襟外套","group":"knitwear","why":"100%喀什米爾做出蓬鬆的長毛感。特價比PROGA純喀什米爾開襟款省990元，要預留乾洗費。","care":"100%喀什米爾，寬版剪裁，兩側有貼袋。長纖維可能掉毛，深淺色相疊時要留意。只能乾洗，不可水洗或烘乾。","note":"UQ男裝頁標為女裝、男女適穿。另兩款為女裝，領型和衣長不同，僅比較純喀什米爾開襟衫的入手成本。","b":["sweaterP","sweaterM"],"v":[{"k":"55232","sku":"487855","price":2990,"orig":3990,"target":2990,"channel":"指定店舖","alert":"男女適穿・預選色S、L"}]},{"t":"HEATTECH超極暖緊身褲","group":"innerwear","why":"內側密刷毛，彈性織法方便屈膝。保暖度約為一般HEATTECH的2.25倍，特價單買比WIWI省109元。","care":"褲身含35%聚酯纖維、34%壓克力纖維、23%嫘縈和8%彈性纖維。40°C弱水流機洗，不可烘乾。前開式緊身褲依官網說明拆封後不能退貨。","note":"倍數依UQ自家衣物熱阻值計算。迪卡儂入門款更便宜。若一次買兩件，WIWI組合也較省。","b":["y1","thermWI","thermBottom9"],"v":[{"k":"55115","sku":"479538／469988／486937","price":690,"orig":890,"target":690,"end":"12/31"}],"focus":60},{"t":"防風無縫羽絨連帽外套","group":"outerwear","why":"和迪卡儂TREK 500只差9元。前襟用防水拉鍊，衣身減少縫孔，風大時較不容易灌風。","care":"大身填充為90%羽絨、10%羽毛。無縫設計仍保留袖子等部位的接縫，外層只能防小雨。40°C手洗，不可烘乾。","note":"lativ一般連帽款更便宜。Marmot也用750蓬鬆度羽絨，缺少同條件的整件保暖測試。","b":["l75100","decg","e19"],"v":[{"k":"54850","sku":"486176","price":2990,"orig":3490,"target":2990,"end":"12/31"}]},{"t":"可機洗針織POLO衫","group":"knitwear","why":"棉和木代爾織出滑順手感，裝洗衣袋就能機洗。查核時比H&M針織POLO衫特價少360元。","care":"素面與條紋為49%棉、38%木代爾、13%尼龍。開領款改為53%棉、35%木代爾、12%尼龍。翻面放洗衣袋，40°C弱水流洗。","note":"H&M強調涼感，無印良品用羅紋織法。三款的織紋和垂墜感不同。","b":["poly1","knitp"],"v":[{"k":"53214","sku":"481725","price":390,"orig":790,"target":590,"name":"素面","alert":"部分尺寸"},{"k":"53719","sku":"485611","price":390,"orig":790,"target":590,"name":"條紋","alert":"部分尺寸"},{"k":"54135","sku":"482328","price":390,"orig":790,"target":590,"name":"開領","alert":"部分尺寸"}]},{"t":"DRY-EX無側縫運動短T","group":"tops","why":"腋下透氣，側腰沒有縫線，袖口和下襬也平整。跑步時容易磨到皮膚，這些細節特別有用。","care":"聚酯纖維混尼龍，批次不同，尼龍比例約30%至36%。圓筒剪裁減少側腰摩擦，布面另有防臭加工。40°C弱水流洗。","note":"lativ也有無側縫款。以迪卡儂快乾短T為基準，特價時多41元能兼顧透氣與減少摩擦。","b":["runt","decrun","hmbas1"],"v":[{"k":"53341","sku":"476222／482779","price":390,"orig":590,"target":390}]},{"t":"羊毛混紡針織西裝外套","group":"outerwear","why":"含88%羊毛，前片挺、袖背較薄。比lativ棉混紡針織西裝原價多200元，喜歡羊毛質感可以選這件。","care":"88%羊毛、12%尼龍。縮絨加工讓針織面料比較有支撐力。這件需要乾洗，不能用洗衣機，請把保養費一起算進去。","note":"lativ另有活動價。GUABELLO面料款供對照含毛量，內裡和剪裁有差異。","b":["l74822","wa2"],"v":[{"k":"55241","sku":"488181","price":1490,"orig":2490,"target":1490}]},{"t":"HEATTECH極暖喀什米爾混紡上衣","group":"innerwear","why":"薄薄的九分袖內搭含9%喀什米爾，手感滑順。高領特價比NET的10%混紡翻領款省109元。","care":"57%壓克力纖維、28%嫘縈、9%喀什米爾與6%彈性纖維。可翻面入袋，以40°C弱水流機洗，勿烘乾。","note":"NET翻領與UQ高領的領口高度不同。只想基本保暖，lativ輕磨毛更便宜。","b":["knw3","knw2","l74563"],"v":[{"k":"56018","sku":"481442／486863","price":490,"orig":690,"target":490,"name":"高領・橄欖綠／深紫"},{"k":"54619","sku":"481442／486863","price":590,"orig":690,"target":490,"name":"高領・其他色","end":"01/07","why":"薄內搭含9%喀什米爾，手感滑順。這一頁和NET翻領款只差9元，等到接近指定色的低價再買。","tones":"07灰、09黑、30原色、69海軍藍"},{"k":"55714","sku":"486861／481441／492332","price":590,"orig":690,"target":490,"name":"圓領","end":"01/07","why":"含9%喀什米爾，圓領方便當內搭。目前NET的10%混紡圓領便宜11元，等到建議價就能省89元。","tones":"03灰、07灰、09黑、30原色、34棕、69海軍藍"}]},{"t":"羊毛混紡短大衣","group":"outerwear","why":"表布含33%羊毛，短版方便活動。這次降價後，比含17%到23%羊毛的NET款低509元。","care":"表布含33%羊毛、67%聚酯纖維。腰部有大口袋，左胸有內袋。短版活動方便，覆蓋範圍也較少。需乾洗，勿烘乾。","note":"NET的比例依顏色而異。回到原價時，同樣預算可以選無印良品含60%羊毛的外套。","b":["knw4","wcoat"],"v":[{"k":"55130","sku":"486818","price":1490,"orig":2990,"target":1490,"drop":200}]},{"t":"DRY-EX網眼POLO衫","group":"tops","why":"特價和lativ快乾網眼款同價，袖口和下襬還做了無縫收邊。穿POLO容易磨手臂的人值得試。","care":"大身是65%再生聚酯纖維、35%尼龍。網眼增加通風，袖口和下襬減少凸起的縫線。40°C弱水流機洗。","note":"迪卡儂基本款更便宜。是否值得多付41元，取決於你有多在意收邊觸感。","b":["polo","e9"],"v":[{"k":"54679","sku":"482305","price":290,"orig":790,"target":290,"name":"素面・灰黃綠","alert":"預選色XS–XL","tones":"03灰、41黃、53綠"},{"k":"53467","sku":"483972","price":290,"orig":790,"target":290,"name":"印花","alert":"預選色XS、S","tones":"09黑、15紅、66藍"},{"k":"53405","sku":"482305","price":790,"orig":790,"target":290,"name":"素面・白黑藍","why":"袖口和下襬採無縫收邊，減少手臂摩擦。這一頁比lativ快乾網眼款貴，等兩款同價再買。","tones":"00白、09黑、68藍"}]},{"t":"特級彈性長褲","group":"pants","why":"彈性尼龍有挺度，碰上小雨能撥水。橄欖綠零碼價比lativ彈性長褲活動價少100元。","care":"大身79%尼龍、21%彈性纖維，錐形褲管。40°C弱水流機洗，布面的防潑水效果會隨洗滌減弱。","note":"lativ主打抗UV和吸排，無印良品的撥水長褲用聚酯纖維。","b":["runp","twil"],"v":[{"k":"55316","sku":"475598／482928","price":390,"orig":1290,"target":390,"name":"57橄欖綠","alert":"僅XS、S","drop":200},{"k":"56042","sku":"482928／475598／490588","price":1290,"orig":1290,"target":390,"name":"其他色","why":"有彈性的尼龍布面還能擋小雨。若現有零碼不合身，這一頁等到比lativ活動價低100元再買。","tones":"08深灰、09黑、32米色、69海軍藍"}],"focus":99},{"t":"PUFFTECH兩穿領輕暖背心","group":"outerwear","why":"領口往內一扣，圓領就變成V領。穿在外套裡能藏起領邊，脫下來還能收成一小包。","care":"尼龍表布搭配聚酯纖維填充，能用壓釦固定折好的領口。40°C手洗，勿烘乾。","note":"NET鋪棉背心和lativ羽絨背心都較便宜。只需要保暖，選基本立領款就好。","b":["e31","y7","vest"],"v":[{"k":"54868","sku":"487440","price":990,"orig":1290,"target":990,"channel":"指定店舖"}]},{"t":"Hybrid羽絨連帽外套","group":"outerwear","why":"羽絨和吸濕發熱填料分區配置，背部留有透氣結構。走路時背部容易悶熱，可以優先選它。","care":"上身部分填充為85%再生羽絨和15%羽毛。背面內層用網布，外層有透氣結構。胸袋拉鍊防水，外層只能擋小雨。40°C手洗，不可烘乾。","note":"特價與迪卡儂TREK 500接近。一般連帽羽絨有更低價的lativ，這裡看重分區填充與散熱。","b":["l75100","decg"],"v":[{"k":"55214","sku":"488344","price":2990,"orig":3490,"target":2990,"end":"12/31"}]},{"t":"AIRism棉質網眼POLO衫","group":"tops","why":"網眼布有棉質觸感，穿上有涼感。指定色比H&M和無印良品的涼感POLO衫至少省259元。","care":"主布為57%棉、43%尼龍，領口有仿貝殼鈕扣。各批次的羅紋配方略有不同。40°C機洗，勿烘乾。","note":"無印良品用純棉鹿子織，H&M另有速乾設計。各色與批次的供貨不同。","b":["muair1","coolmen0"],"v":[{"k":"54452","sku":"479724／482302","price":390,"orig":790,"target":390,"name":"彩色・482302","alert":"部分尺寸","tones":"11粉紅、14紅、18酒紅、42黃、53綠、57橄欖綠、62藍、68藍"},{"k":"55161","sku":"475367","price":390,"orig":790,"target":390,"name":"57橄欖綠","alert":"僅XS","color":"57"},{"k":"54605","sku":"465196","price":390,"orig":790,"target":390,"name":"基本色・465196","alert":"預選色僅XS","tones":"00白、02淺灰、08深灰、09黑"},{"k":"55848","sku":"482302／479724／489950","price":790,"orig":790,"target":390,"name":"基本色・489950","why":"帶涼感的網眼布保留棉質觸感。這一頁比H&M與無印良品都貴，等到接近指定色的特價再買。","tones":"00白、02淺灰、08深灰、09黑、38深棕、69海軍藍"},{"k":"50626","sku":"475367","price":790,"orig":790,"target":390,"name":"基本色・475367","why":"帶涼感的網眼布保留棉質觸感。這一頁比H&M與無印良品都貴，等到接近指定色的特價再買。","tones":"00白、02淺灰、08深灰、09黑、69海軍藍"}]},{"t":"小羊毛針織衫","group":"knitwear","why":"想要圖紋和蓬鬆手感，特價能買到100%羊毛，比無印良品純羊毛圓領便宜162元。要能接受手洗。","care":"兩款都是100%羊毛。用30°C水輕輕手洗，避免大力搓揉、擰乾或烘乾，也可送乾洗。","note":"同價的UQ純美麗諾可機洗，更適合常洗的人。lativ的V領單價低，羊毛占28%。","b":["wool","crew2","l74633"],"v":[{"k":"55281","sku":"486087","price":790,"orig":1290,"target":790,"name":"圖紋圓領","channel":"指定店舖"},{"k":"55296","sku":"486086","price":790,"orig":990,"target":790,"name":"淺V領","channel":"指定店舖","alert":"預選色僅M","why":"淺V領留出頸部空間，整件用100%羊毛。比lativ的28%混紡V領活動價多240元，適合偏好蓬鬆手感的人。"}]},{"t":"純棉寬版牛仔褲","group":"pants","why":"純棉布料能撐出寬直的褲管。米白特價若有合適腰圍，比lativ同為純棉的寬版褲省200元。","care":"兩頁的褲身都是100%棉，口袋布另含聚酯纖維。褲管寬直，沒有彈性纖維，先確認腰圍再選。可以40°C水機洗，請勿烘乾。","note":"H&M對照款是寬鬆剪裁。官網依顏色分頁，其他顏色的原價和查核價都不同。","b":["l75248","mjean0"],"v":[{"k":"55163","sku":"482868","price":390,"orig":790,"target":390,"name":"01米白","alert":"34、35、36、40吋","color":"01","drop":200},{"k":"54220","sku":"482868／485629","price":790,"orig":1290,"target":390,"name":"其他色","why":"純棉布料穿起來有挺度，但目前比lativ的純棉寬版褲貴200元。等其他顏色也降到米白款的價位再買。","tones":"08深灰、09黑、62藍、65藍、67藍"}],"focus":99},{"t":"AIRism棉質圓領長T","group":"tops","why":"看起來像棉T，穿上有涼感，流汗後也較快乾。指定色花一般棉長袖的預算就能買到。","care":"主布為53%棉、47%聚酯纖維，圓領較窄。40°C機洗，請勿烘乾。","note":"lativ與無印良品的對照品是日常棉長袖，用來衡量多花多少錢能買到機能布料。","b":["e34","longtee"],"v":[{"k":"55703","sku":"485562／479781／486102","price":290,"orig":590,"target":290,"name":"指定色・486102","alert":"預選色XS–XL","tones":"08深灰、11粉紅、16紅、65藍、70淺紫"},{"k":"55568","sku":"486102／485562／479781／475349／489924","price":590,"orig":590,"target":290,"name":"其他色・489924","why":"兼有棉質外觀和接觸涼感。目前比無印良品棉長袖貴240元，等接近一般棉T價位再買。","tones":"00白、06灰、09黑、12粉紅、30原色、39深棕、58深綠、68藍"}]},{"t":"合身彈性卡其褲","group":"pants","why":"棉包覆聚酯纖維，坐久比較不容易皺。若能接受深橘色，特價比NET合身彈性褲便宜169元。","care":"59%棉、38%聚酯纖維和3%彈性纖維。合身剪裁，布料能伸展。可用40°C水機洗，請勿烘乾。","note":"lativ是修身直筒，H&M更貼身。不同剪裁要分別核對臀圍和大腿寬。","b":["khakim0","l72107","hkhakim1"],"v":[{"k":"55319","sku":"487209","price":390,"orig":1290,"target":390,"name":"29深橘","alert":"部分腰圍","color":"29","drop":200},{"k":"55833","sku":"487209／490551／494838","price":1290,"orig":1290,"target":390,"name":"其他色","why":"棉包覆聚酯纖維，久坐也較不易皺。這一頁比NET、lativ都貴，等到接近深橘款的零碼價再買。","tones":"01米白、09黑、32米色、35棕、56橄欖綠、57橄欖綠、69海軍藍"}],"focus":99},{"t":"DRY-EX網眼運動短T","group":"tops","why":"網眼集中在腋下和背中央，袖口與下襬少了凸起縫線。指定色比H&M運動網布短T少109元。","care":"素面款為65%聚酯纖維、35%尼龍。印花款改用整體網眼，尼龍占38%。兩種款式都做了無縫收邊，可用40°C弱水流洗。","note":"迪卡儂快乾款單件更低。這款適合重視網眼位置和收邊觸感的人。","b":["hmbas1","decrun"],"v":[{"k":"55356","sku":"482299","price":390,"orig":590,"target":390,"name":"素面・56橄欖綠","alert":"XS、S、3XL","color":"56"},{"k":"55355","sku":"483970","price":390,"orig":590,"target":390,"name":"印花・03灰","alert":"S、3XL、4XL","color":"03","why":"整件用網眼布通風，袖口和下襬也做平整收邊。灰色特價比H&M運動網布短T少109元。"},{"k":"53502","sku":"482299","price":590,"orig":590,"target":390,"name":"素面・其他色","why":"網眼集中在腋下和背中央，容易出汗的部位更通風。等到比H&M網布短T低約100元再買。","tones":"00白、08深灰、09黑、24橘、54綠"},{"k":"53429","sku":"483970","price":590,"orig":590,"target":390,"name":"印花・68藍","alert":"僅XS、S","color":"68","why":"整件用網眼布通風，袖口和下襬也做平整收邊。藍色還比H&M網布短T貴，想省錢可先看灰色。"}]},{"t":"特級極輕羽絨外套","group":"outerwear","why":"L號約220克，750+羽絨能收進快拆袋。lativ也有防靜電設計，等價差縮到100元再買。","care":"尼龍外層可防小雨。大身填充為90%羽絨和10%羽毛，750+指原料蓬鬆度。防靜電處理只在內裡。40°C手洗，勿烘乾。","note":"以lativ極輕款的活動價作參考。無印良品也能收小，羽絨比例同為九成。","b":["light","y5"],"v":[{"k":"55314","sku":"492390","price":1690,"orig":1990,"target":1490,"end":"12/31"}]},{"t":"防潑水多口袋機能短褲","group":"pants","why":"快扣腰帶好調，拉鍊口袋能收好鑰匙，布面還能擋小雨。特價比迪卡儂NH500少259元。","care":"素面款用尼龍，印花款用聚酯纖維。防潑水會逐漸減弱。腰圍可用快扣調整，拉鍊袋方便收住鑰匙。40°C弱水流機洗。","note":"Montbell用彈性尼龍。若只需要運動短褲，lativ兩件組的平均單價較低。","b":["coolpants2","e12","runs"],"v":[{"k":"53769","sku":"482937／482939／488371","price":390,"orig":790,"target":390,"name":"素面","alert":"預選色XS、S"},{"k":"54156","sku":"489563","price":390,"orig":790,"target":390,"name":"印花","alert":"僅XS、S","color":"06"}],"focus":62},{"t":"PUFFTECH中空纖維外套","group":"outerwear","why":"中空纖維在潮濕時仍能保暖，手洗後比羽絨快乾。連帽款等降到與lativ防水鋪棉款同價再買。","care":"尼龍外層、聚酯纖維填充。官網標示高濕度下仍能保暖，內側做了防靜電處理。外層可防小雨，40°C手洗，不可烘乾。","note":"UQ強項是輕量和易洗，lativ另有防水設計。無帽款建議比連帽款再少200元。","b":["l70657","y8"],"v":[{"k":"54723","sku":"486172","price":1690,"orig":1990,"target":1490,"name":"連帽"},{"k":"55085","sku":"486171","price":1490,"orig":1690,"target":1290,"name":"無帽","why":"中空填充纖維在高濕度下仍能保暖，手洗後較快乾。少了帽子，建議等到和雙層織法連帽款同價。"}]},{"t":"DRY抗皺舒適短袖襯衫","group":"tops","why":"快乾針織布配彈性縫線，伸手活動更自在。特價比lativ商務短袖活動價至少省109元。","care":"51%聚酯纖維、49%棉。以針織布和彈性縫線保留活動空間。可用40°C弱水流洗，洗後盡快整平晾乾。","note":"lativ素面和條紋的價格不同。無印良品是純棉牛津梭織，手感較挺。","b":["l72074","l720750110","oxshort"],"v":[{"k":"53783","sku":"467509／474514／482468","price":290,"orig":990,"target":290,"name":"條紋・63藍","alert":"僅XS、S"},{"k":"53780","sku":"482470","price":290,"orig":990,"target":290,"name":"條紋・64藍","alert":"僅XS、S","color":"64"},{"k":"53777","sku":"482471","price":290,"orig":990,"target":290,"name":"條紋・65藍","alert":"僅XS、S","color":"65"},{"k":"53739","sku":"474515／482469","price":290,"orig":990,"target":290,"name":"條紋・68藍","alert":"僅XS"},{"k":"53631","sku":"474513／464937／482467","price":290,"orig":990,"target":290,"name":"素面・白灰藍","alert":"預選色僅XS","tones":"00白、02淺灰、64藍"},{"k":"50968","sku":"474517","price":290,"orig":990,"target":290,"name":"素面・61藍","alert":"僅XS","color":"61"}],"flat":true},{"t":"DRY-EX防曬連帽外套","group":"outerwear","why":"UPF50+搭配雙向彈性網眼布，流汗時能透氣。等到只比lativ的UPF40+款多100元再買。","care":"聚酯纖維網眼布利於通風，縱橫都能伸展。主款有拇指孔，抬手時袖子較不易往上跑。40°C弱水流機洗。需要防小雨可改選可攜式款。","note":"UV100對照款強調涼感和收納。常遇小雨，可以改看可攜式防曬外套。","b":["l72574","uvs0"],"v":[{"k":"53274","sku":"475387／487511","price":990,"orig":990,"target":790,"name":"素面"},{"k":"53646","sku":"483975／487512","price":990,"orig":990,"target":790,"name":"印花"}]},{"t":"Hybrid羽絨大衣","group":"outerwear","why":"長版能多遮一截，背部留有透氣結構，帽子也可拆。遊遍天下中長版更便宜，等兩款價差縮小再買。","care":"身片上方填充90%羽絨與10%羽毛，其他部位另用聚酯纖維與嫘縈。750+為羽絨原料蓬鬆度。表面防小雨。40°C手洗，不可烘乾。","note":"遊遍天下是中長版，Columbia是長版，兩款都標示防水。UQ只能防小雨，建議價以接近前者為準。","b":["coatG","coatC"],"v":[{"k":"55219","sku":"487322","price":3490,"orig":3990,"target":2990,"alert":"預選色XS、L、XL"}]},{"t":"亞麻混紡休閒短褲","group":"pants","why":"主布含34%亞麻，保留麻的自然紋理，又有棉的柔軟。小尺寸特價比H&M亞麻混紡款省509元。","care":"大身66%棉、34%亞麻。棉帶來柔軟手感，亞麻留下自然紋理，也容易有摺痕。40°C弱水流機洗，勿烘乾。","note":"H&M的混紡比例和剪裁不同。無印良品用純亞麻，適合追求純麻手感的人。","b":["summerhm0","mushorts0"],"v":[{"k":"53311","sku":"482260","price":390,"orig":590,"target":390,"alert":"預選色XS、S"}],"focus":65},{"t":"特級抗皺針織彈性襯衫","group":"tops","why":"比lativ純棉防皺襯衫活動價多40元，就同時有針織彈性、快乾和抗皺。適合常走動又容易流汗的人。","care":"51%聚酯纖維、49%棉，針織結構方便伸展。40°C弱水流洗。抗皺程度仍受洗法影響，領口和門襟可能要稍微熨燙。","note":"H&M也有彈性和快乾設計，特價仍高160元。NET對照款是合身剪裁。","b":["biz","shortox0","menshirt0"],"v":[{"k":"52975","sku":"482408","price":590,"orig":1290,"target":590,"alert":"僅XS、S","color":"63"}],"flat":true},{"t":"喀什米爾圍巾","group":"accessories","why":"純喀什米爾做成小尺寸，圍起來輕巧。原價就比BANNIES’同材質窄版特價少1,014元。","care":"100%喀什米爾，兩端有流蘇。需要大面積包覆或頸部容易刺癢，建議先確認長寬並試圍。需乾洗，不可烘乾。","note":"厚度和長寬不同，價差只代表買一條的花費。一般純羊毛圍巾可以選更便宜的NET。","b":["scarfB","scfs4","sc6"],"v":[{"k":"55030","sku":"486760","price":1490,"orig":1690,"target":1690,"channel":"台北旗艦店與網路"}],"flat":true},{"t":"義大利牛皮無孔皮帶","group":"accessories","why":"托斯卡尼鞣製牛皮配無孔滑扣，飯後也能微調鬆緊。比RED TORNADO義大利牛皮無孔款省990元。","care":"兩款都是在義大利鞣製的牛革，成品加工地因批次而異。滑扣與新皮革可能較緊，建議先試拉。受潮或摩擦可能移色，避免淋濕後貼著淺色衣物。","note":"RED TORNADO用合頁扣，FREED用自動扣。只在意牛皮材質，lativ一般皮帶更便宜。","b":["e16","e17","l72962"],"v":[{"k":"55521","sku":"486185／489597","price":890,"orig":890,"target":890,"name":"滑扣・489597"},{"k":"53145","sku":"478300／481626","price":890,"orig":890,"target":890,"name":"滑扣・481626","alert":"預選色僅M"}],"focus":50},{"t":"喀什米爾針織毛帽","group":"accessories","why":"帽身是純喀什米爾，帽口有彈性，戴起來更服貼。即使原價也比H&M純喀什米爾毛帽標價少509元。","care":"帽身為100%喀什米爾。帽口羅紋為95%喀什米爾、4%尼龍和1%彈性纖維，整頂並非全純。經防起毛球加工，30°C手洗，勿烘乾。","note":"H&M僅參考標價，實際供貨請再確認。兩款對照品標示純喀什米爾，UQ帽口另有混紡。","b":["cashhat1","hatmore2"],"v":[{"k":"55006","sku":"486755","price":990,"orig":1290,"target":1290,"channel":"台北旗艦店與網路"}],"focus":50},{"t":"HEATTECH防風鋪棉手套","group":"accessories","why":"手背鋪棉、內側有防風膜，滑手機也不用脫下。特價比SNOW TRAVEL防風觸控款便宜400元。","care":"手背為聚酯纖維，手心混9%彈性纖維。貼膚側是吸濕發熱刷毛。防潑水與觸控效果會隨使用衰退，手部濕度也會影響觸控。40°C手洗。","note":"只求觸控，蒂巴蕾更便宜。無印良品另有羊毛混紡款，擋風方式不同。","b":["e2","glove","e0"],"v":[{"k":"54861","sku":"486205","price":390,"orig":590,"target":390}],"focus":50},{"t":"羊毛喀什米爾混紡毛帽","group":"accessories","why":"帽身以85%羊毛搭配15%喀什米爾。降價後比UQ帽身純喀什米爾款省400元，重視預算就選它。","care":"帽口含82%羊毛、14%喀什米爾及少量尼龍與彈性纖維。帽身有JW ANDERSON刺繡，頭圍較大建議先試戴。30°C手洗，不可烘乾。","note":"兩款對照品都含30%喀什米爾，Ray BEAMS為女款貝雷帽。只比較毛料和入手成本，帽型不同。","b":["woolbeanie3","beanieR"],"v":[{"k":"55290","sku":"488440","price":590,"orig":990,"target":590,"channel":"指定店舖","drop":200}],"focus":50}],"refs":{"cash0":["PROGA","純喀什米爾圓領毛衣",3580,"特價","https://proga.tw/product/PRG25023B/100%E7%B4%94Cashmere%E5%96%80%E4%BB%80%E7%B1%B3%E7%88%BE%E5%9C%93%E9%A0%98%E9%87%9D%E7%B9%94%E9%95%B7%E8%A2%96%E6%AF%9B%E8%A1%A3%E7%94%B7%E6%A8%99%E6%BA%96"],"cash":["無印良品","MUJI Labo純喀什米爾圓領",4194,"特價","https://shop.muji.tw/SalePage/Index/12188801"],"cashhigh":["無印良品","MUJI Labo純喀什米爾高領",3474,"特價","https://shop.muji.tw/SalePage/Index/10155393"],"wool":["無印良品","可水洗純羊毛高密織圓領",952,"特價","https://shop.muji.tw/SalePage/Index/12214394"],"crew2":["H&M","純美麗諾羊毛套衫",1799,"","https://www2.hm.com/zh_asia3/productpage.1287985002.html"],"l74633":["lativ","28%羊毛混紡V領",650,"活動價550元","https://www.lativ.com.tw/product/746330110"],"suitpant":["lativ","四面彈力格紋西裝九分褲",490,"零碼","https://www.lativ.com.tw/product/68706"],"commute1":["plain-me","防潑水彈性上班褲",2090,"會員價1,986元","https://www.plain-me.com/men/product-detail/PLN3579-26193005"],"l72303":["lativ","UPF40+可收納防潑水風衣",499,"活動價450元","https://www.lativ.com.tw/product/723030110"],"uvs0":["UV100","Suptex清涼收納連帽外套",1299,"","https://www.uv100.com/product/30aa26029/"],"uvb3":["UV100","防潑水自體收納連帽外套",1799,"","https://www.uv100.com/product/30aa25129/"],"therm5":["迪卡儂","BL 500加厚保暖內搭衣",349,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E5%8A%A0%E5%8E%9A%E4%BF%9D%E6%9A%96%E9%80%8F%E6%B0%A3%E6%BB%91%E9%9B%AA%E5%BA%95%E5%B1%A4%E5%85%A7%E6%90%AD%E8%A1%A3-bl-500-%E9%BB%91%E8%89%B2-wedze-8759460.html"],"heatW":["無印良品","棉混羊毛保暖圓領長袖T恤",690,"","https://shop.muji.tw/SalePage/Index/12257662"],"thermW":["WIWI","溫灸刷毛圓領發熱衣",799,"任選2件1,190元","https://www.wiwi.com.tw/index.php?f=content&mn=1&module=product&tid=150045"],"supi2":["H&M","標準剪裁Supima棉T恤",699,"","https://www2.hm.com/zh_asia3/productpage.1373171001.html"],"supa3":["Next","N. Premium合身Supima棉T恤",740,"","https://www.next.tw/zh/style/su510101/at5481"],"supa1":["Next","N. Premium純Supima棉T恤",1318,"特價，3件合計","https://www.next.tw/zh/style/su510169/f28441"],"light":["lativ","700+極輕羽絨立領外套",1590,"活動價1,390元","https://www.lativ.com.tw/product/750840230"],"y5":["無印良品","可攜式輕量羽絨立領外套",1990,"","https://shop.muji.tw/SalePage/Index/12186729"],"l75099":["lativ","700+極暖羽絨立領外套",2190,"活動價1,750元","https://www.lativ.com.tw/product/750990110"],"l74634":["lativ","28%羊毛混紡高領",690,"活動價590元","https://www.lativ.com.tw/product/746340110"],"threeD1":["TRANZEND","一體成型純美麗諾圓領",4880,"部分尺碼售完","https://tranzend.co/products/merino-wool-crew-sweater-men-black"],"knitp":["無印良品","棉混紡可水洗羅紋POLO衫",1190,"","https://shop.muji.tw/SalePage/Index/11559027"],"linen0":["H&M","標準剪裁純亞麻長袖襯衫",1499,"","https://www2.hm.com/zh_asia3/productpage.1127523001.html"],"lin":["無印良品","純亞麻水洗長袖襯衫",1590,"","https://shop.muji.tw/SalePage/Index/11566890"],"jean":["lativ","一般純棉直筒牛仔褲",690,"活動價590元","https://www.lativ.com.tw/product/721910110"],"selv":["CENTRALPARK.4PM","赤耳牛仔褲，plain-me販售",2534,"特價","https://www.plain-me.com/men/product-detail/4PM1605-26273189"],"selv0":["Levi’s","505直筒赤耳牛仔褲",5690,"","https://www.levis.com.tw/SalePage/Index/12335852"],"inV":["lativ","輕涼V領短袖T恤",199,"活動價188元","https://www.lativ.com.tw/product/725840410"],"meshA":["ADISI","Tactel Pro快乾V領內衣",690,"2件1,180元","https://www.metroasis.com.tw/SalePage/Index/8922433?lang=zh-TW"],"meshB":["EPOCA","高效排汗V領短袖內衣",780,"","https://www.lafelinostore.com.tw/products/98920"],"wcoat":["無印良品","60%羊毛雙面織外套",2990,"","https://shop.muji.tw/SalePage/Index/12279767"],"coat1":["UNITED ARROWS","表布90%羊毛、10%喀什米爾大衣",21000,"","https://store.united-arrows.tw/pc/ua/item/detail.cgi?itemcd=11251278702&itemclcd=79"],"l70657":["lativ","防水機能鋪棉連帽外套",1890,"活動價1,490元","https://www.lativ.com.tw/product/706570110"],"y8":["無印良品","鋪棉防風連帽外套",1990,"","https://shop.muji.tw/SalePage/Index/12307472"],"l74822":["lativ","棉與聚酯混紡針織西裝",1290,"活動價1,090元","https://www.lativ.com.tw/product/748220110"],"lug0":["plain-me","防潑水彈性西裝外套",3590,"會員價3,411元","https://www.plain-me.com/men/product-detail/PLN11125-26106004/"],"coolwide":["lativ","輕涼棉質寬版T恤",399,"2件660元","https://www.lativ.com.tw/product/725790110"],"tee":["無印良品","水洗天竺寬版圓領短T",350,"","https://shop.muji.tw/SalePage/Index/11673730"],"sweaterP":["PROGA","女款純喀什米爾翻領開襟外套",3980,"特價","https://proga.tw/product/PG26089A/100%E7%B4%94Cashmere%E5%96%80%E4%BB%80%E7%B1%B3%E7%88%BE%E7%BE%8A%E7%B5%A8POLO%E7%BF%BB%E9%A0%98%E9%87%9D%E7%B9%94%E5%A4%96%E5%A5%97"],"sweaterM":["H&M","女款純喀什米爾立領短版開襟衫",4999,"特價","https://www2.hm.com/zh_asia3/productpage.1299546001.html"],"y1":["迪卡儂","BL 500加厚內搭褲",349,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E5%8A%A0%E5%8E%9A%E4%BF%9D%E6%9A%96%E9%80%8F%E6%B0%A3%E6%BB%91%E9%9B%AA%E5%BA%95%E5%B1%A4%E5%85%A7%E6%90%AD%E8%A4%B2-bl-500-%E9%BB%91%E8%89%B2-wedze-8759473.html"],"thermWI":["WIWI","溫灸刷毛發熱褲",799,"任選2件1,190元","https://www.wiwi.com.tw/index.php?f=content&mn=1&module=product&tid=221931&type=event"],"thermBottom9":["迪卡儂","BL BOT900 Tech無縫排汗內搭褲",1249,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E4%BF%9D%E6%9A%96%E6%8E%92%E6%B1%97%E7%84%A1%E7%B8%AB%E6%BB%91%E9%9B%AA%E5%BA%95%E5%B1%A4%E5%85%A7%E6%90%AD%E8%A4%B2-bl-bot900-tech-%E8%BB%8D%E8%97%8D%E8%89%B2-wedze-8873002.html"],"l75100":["lativ","700+極暖羽絨連帽外套",2390,"活動價1,990元","https://www.lativ.com.tw/product/75100"],"decg":["迪卡儂","TREK 500羽絨連帽外套",2999,"","https://www.decathlon.tw/p/down-hoodie-cn22-trek-500-black-forclaz-8772205.html"],"e19":["Marmot","750FP防風連帽羽絨外套",6750,"特價","https://shop.oai.com.tw/product/MarmotAsia_men/PTAGI05DBUYSRCTBHXL9IESBCM/198707028837"],"poly1":["H&M","涼感針織POLO衫",750,"特價","https://www2.hm.com/zh_asia3/productpage.1332214002.html"],"runt":["lativ","吸排無側縫圓領短T",299,"活動價249元","https://www.lativ.com.tw/product/728770440"],"decrun":["迪卡儂","Dry+涼感快乾跑步短袖",349,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E9%80%8F%E6%B0%A3%E8%B7%91%E6%AD%A5-t-%E6%81%A4-dry-%E9%BB%91%E8%89%B2-kalenji-8882892.html"],"hmbas1":["H&M","DryMove網布運動T恤",499,"","https://www2.hm.com/zh_asia3/productpage.1296401024.html"],"wa2":["green label relaxing","GUABELLO 85%羊毛針織西裝",9060,"特價","https://store.united-arrows.tw/pc/glr/item/detail.cgi?itemcd=31221271811&itemclcd=79"],"knw3":["NET","10%喀什米爾混紡翻領發熱衣",599,"","https://www.net-fashion.net/product/765317"],"knw2":["NET","10%喀什米爾混紡圓領發熱衣",579,"","https://www.net-fashion.net/product/765043"],"l74563":["lativ","heatup輕磨毛高領九分袖",350,"2件660元","https://www.lativ.com.tw/product/745630110"],"knw4":["NET","羊毛混紡可拆帽大衣",1999,"","https://m.net-fashion.net/product/723017"],"polo":["lativ","快乾網眼POLO衫",350,"活動價290元","https://www.lativ.com.tw/product/687801430"],"e9":["迪卡儂","Essential網球POLO衫",249,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E7%B6%B2%E7%90%83%E7%9F%AD%E8%A2%96-polo-%E8%A1%AB-essential-%E8%BB%8D%E8%97%8D%E8%89%B2-kuikma-8336032.html"],"runp":["lativ","抗UV吸排彈性長褲",690,"活動價490元","https://www.lativ.com.tw/product/728900310"],"twil":["無印良品","撥水加工彈性斜紋長褲",1790,"","https://shop.muji.tw/SalePage/Index/12159525"],"e31":["NET","鋪棉立領背心43107",799,"","https://m.net-fashion.net/product/721771"],"y7":["無印良品","鋪棉防風立領背心",1272,"特價","https://shop.muji.tw/SalePage/Index/12279896"],"vest":["lativ","極輕羽絨立領背心",1090,"活動價888元","https://www.lativ.com.tw/product/663010440"],"muair1":["H&M","涼感標準剪裁POLO衫",649,"","https://www2.hm.com/zh_asia3/productpage.1303290001.html"],"coolmen0":["無印良品","純棉涼感鹿子織短袖POLO衫",690,"","https://shop.muji.tw/SalePage/Index/11849041"],"l75248":["lativ","純棉寬版牛仔褲",690,"活動價590元","https://www.lativ.com.tw/product/752480110"],"mjean0":["H&M","寬鬆牛仔褲",1499,"","https://www2.hm.com/zh_asia3/productpage.1130274010.html"],"e34":["lativ","純棉圓領長袖T恤",299,"活動另計","https://www.lativ.com.tw/en/product/741140850"],"longtee":["無印良品","水洗天竺圓領長袖T恤",350,"","https://shop.muji.tw/SalePage/Index/11650841"],"khakim0":["NET","合身彈性休閒長褲",559,"單件活動價","https://m.net-fashion.net/product/719450"],"l72107":["lativ","修身直筒卡其褲",690,"活動價590元","https://www.lativ.com.tw/product/721070110"],"hkhakim1":["H&M","貼身棉質卡其褲",799,"","https://www2.hm.com/zh_asia3/productpage.1248348004.html"],"coolpants2":["迪卡儂","NH500健行短褲",649,"","https://www.decathlon.tw/p/%E7%94%B7%E6%AC%BE%E5%81%A5%E8%A1%8C%E7%9F%AD%E8%A4%B2-nh500-regular-%E7%81%B0%E8%89%B2-quechua-8644369.html"],"e12":["Montbell","CANYON撥水短褲",2200,"","https://www.montbell.com.tw/products/canyon-shorts%E7%94%B7%E6%AC%BE%E7%9F%AD%E8%A4%B21105739"],"runs":["lativ","吸排彈性網眼短褲",499,"2件660元","https://www.lativ.com.tw/product/72888"],"l72074":["lativ","商務彈性短袖襯衫",499,"活動價399元","https://www.lativ.com.tw/product/720740110"],"l720750110":["lativ","棉混紡商務彈性條紋短袖襯衫",590,"活動價450元","https://www.lativ.com.tw/product/720750110"],"oxshort":["無印良品","水洗牛津布扣領短袖襯衫",890,"","https://shop.muji.tw/SalePage/Index/11711431"],"l72574":["lativ","UPF40+涼感連帽外套",690,"任2件優惠另計","https://www.lativ.com.tw/product/725740210"],"coatG":["遊遍天下","GlobeTex可拆帽中長版羽絨外套",2899,"PChome特價","https://24h.pchome.com.tw/prod/DEBLNN-A900FMHEA?p=1"],"coatC":["Columbia","OT防水極暖羽絨連帽長版外套",13520,"特價","https://www.columbiasportswear.com.tw/SalePage/Index/10960639"],"summerhm0":["H&M","合身亞麻混紡短褲",899,"","https://www2.hm.com/zh_asia3/productpage.1256418001.html"],"mushorts0":["無印良品","純亞麻水洗短褲",714,"特價","https://shop.muji.tw/SalePage/Index/10970876"],"biz":["lativ","純棉商務防皺長袖襯衫",690,"活動價550元","https://www.lativ.com.tw/product/743790130"],"shortox0":["H&M","涼感四向彈性合身襯衫",750,"特價","https://www2.hm.com/zh_asia3/productpage.1321648003.html"],"menshirt0":["NET","合身防皺長袖襯衫",699,"","https://www.net-fashion.net/product/729523"],"scarfB":["BANNIES’","純喀什米爾窄版素面圍巾",2704,"單件8折","https://cashmeretw.com/collections/cashmere-scarves/products/cashmere-scarf-narrow-wine"],"scfs4":["好感未來","純喀什米爾薄圍巾",3480,"","https://www.melike.tw/products/cashmerescarf"],"sc6":["NET","一般純羊毛窄版圍巾",399,"","https://www.net-fashion.net/product/769625"],"e16":["RED TORNADO","義大利牛皮無孔合頁扣皮帶",1880,"","https://www.pinkoi.com/product/ntABtJPd"],"e17":["FREED","牛皮自動扣皮帶",1680,"","https://www.ifreed.com.tw/FRBELT020"],"l72962":["lativ","進口牛皮紳士皮帶",499,"2件660元","https://www.lativ.com.tw/product/729620110"],"cashhat1":["H&M","純喀什米爾羅紋毛帽",1799,"標價參考","https://www2.hm.com/zh_asia3/productpage.1262553001.html"],"hatmore2":["agnès b.","Jacky純喀什米爾毛帽",3486,"特價","https://www.agnesb.com.tw/product/206FAV35_903?categoryId=%E5%A5%B3%E8%A3%9D%2C%2Flandingpage%2Fwomen%3E%E9%85%8D%E9%A3%BE%2C21040600000027%3E%E5%B8%BD%E5%AD%90%2C21040600000048"],"e2":["蒂巴蕾","極暖防水觸控手套",349,"","https://24h.pchome.com.tw/prod/DIAERL-A900JHPEQ"],"glove":["無印良品","羊毛混內起毛觸控手套",472,"特價","https://shop.muji.tw/SalePage/Index/12279608"],"e0":["SNOW TRAVEL","AR-71防風防潑水觸控手套",790,"","https://24h.pchome.com.tw/prod/DEBLLW-A9007HSHO"],"woolbeanie3":["UNITED ARROWS","70%羊毛、30%喀什米爾毛帽",2079,"特價","https://store.united-arrows.tw/pc/ua/item/detail.cgi?itemcd=17386000026&itemclcd=19"],"beanieR":["Ray BEAMS","女款羊毛混30%喀什米爾貝雷帽",1840,"","https://www.beams.tw/item/raybeams/hat/61411270296/"]},"moved":{"55052":"knitwear","56058":"pants","54935":"outerwear","55354":"knitwear","55217":"innerwear","54138":"accessories"}}</script>
-<script>(() => {
+<script>
+(() => {
   'use strict';
   const {cards,refs,moved}=JSON.parse(document.getElementById('selections').textContent);
   const rack=document.getElementById('rack');
@@ -349,7 +347,8 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
   const fmt=n=>n.toLocaleString('en-US');
   const icon=name=>`<svg aria-hidden="true" class="ico"><use href="#${name}"/></svg>`;
   const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-  const ended=day=>Boolean(day) && Date.now()>Date.parse((day.startsWith('01')?'2027-':'2026-')+day.replace('/','-')+'T23:59:59.999+08:00');
+  const deadline=day=>Date.parse((day.startsWith('01')?'2027-':'2026-')+day.replace('/','-')+'T23:59:59.999+08:00');
+  const ended=day=>!!day && Date.now()>deadline(day);
   const current=cards.map(c=>c.v[0]);
   function verdict(v){
     if(ended(v.end))return ['hold','優惠已結束','clock'];
@@ -366,20 +365,18 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
     return `<label class="picker"><span aria-hidden="true">${esc(c.v[0].name)}</span>${icon('down')}<select autocomplete="off" aria-label="選擇${esc(c.t)}的款式或顏色">${options}</select></label>`;
   }
   function render(c,i){
-    const v=current[i],title=esc(c.t);
-    return `<article id="p-${product(v.k)}" class="card" aria-labelledby="title-${i}" data-index="${i}">
-      <div class="visual${c.flat?' flat':''}" style="--focus:${c.focus||0}%">
-        <a href="${link(v.k)}" ${ext} tabindex="-1"></a>
+    const v=current[i], title=esc(c.t);
+    return `<article class="card" id="p-${product(v.k)}" aria-labelledby="title-${i}" data-index="${i}">
+      <div class="layout row">
+        <div class="visual${c.flat?' flat':''}" style="--focus:${c.focus||0}%"><a href="${link(v.k)}" ${ext} tabindex="-1"></a></div>
+        <div class="item"><h2 id="title-${i}">${title}</h2>${picker(c)}</div>
+        <div class="why"><h3>為什麼值得買</h3><p class="reason"></p></div>
+        <button type="button" class="expand" aria-label="${title}的材質與比價" aria-expanded="false" aria-controls="detail-${i}">材質與比價${icon('down')}</button>
+        <dl class="prices" aria-label="新台幣，2026年12月30日查核"></dl>
         <div class="chips"></div>
+        <a class="shop" href="${link(v.k)}" ${ext}>官網${icon('up')}</a>
       </div>
-      <h2 id="title-${i}">${title}</h2>
-      <div class="whyline"><h3>為什麼值得買</h3>${picker(c)}</div>
-      <p class="reason"></p>
-      <dl class="prices" aria-label="新台幣，2026年12月30日查核"></dl>
-      <div class="actions">
-        <button type="button" class="expand" aria-label="查看${title}的材質與比價" aria-expanded="false" aria-controls="detail-${i}">材質與比價${icon('down')}</button>
-        <a class="shop" href="${link(v.k)}" ${ext}>官網選購${icon('up')}</a>
-      </div>
+      <section class="details" id="detail-${i}" aria-label="${title}的材質與比價" hidden></section>
     </article>`;
   }
   function bench(k){
@@ -388,23 +385,22 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
          <span class="money">$${fmt(price)}${extra?`<small>${esc(extra)}</small>`:''}</span>${icon('up')}</a></li>`;
   }
   function detail(c,i){
-    const v=current[i],name=esc(c.t+(v.name?' · '+v.name:''));
-    const sku=esc('貨號'+v.sku+(v.channel?' · '+v.channel:''));
-    const history=v.drop?`<p class="change">${icon('tag')}這個款式比12/29凌晨查核時少${fmt(v.drop)}元。</p>`:'';
+    const v=current[i], sku=esc('貨號'+v.sku+(v.channel?' · '+v.channel:''));
+    const history=v.drop?`<p class="change">${icon('tag')}查核時比12/29凌晨少${fmt(v.drop)}元</p>`:'';
     return `<div class="inner">
-      <div class="topline"><h3 id="sub-${i}">${name}</h3><button type="button" class="close" aria-label="收合${name}">${icon('x')}</button></div>
-      <div class="columns">
-        <div class="text">
-          <h4>材質與保養</h4><p>${esc(c.care)}</p>
-          <p class="fine identity">${sku}${v.tones?`<br>官網色號 ${esc(v.tones)}`:''}</p>
-          ${history}
-        </div>
-        <div class="comparisons">
-          <h4>其他品牌怎麼賣</h4><p>${esc(c.note)}</p>
-          <ul class="brands">${c.b.map(bench).join('')}</ul>
-          <p class="fine">以12/30單件標價為主，活動與組合價另註。點品牌看來源。</p>
-        </div>
+      <div class="material">
+        <h3>材質與保養</h3>
+        <p>${esc(c.care)}</p>
+        <p class="fine codes">${sku}${v.tones?`<br>官網色號 ${esc(v.tones)}`:''}</p>
+        ${history}
       </div>
+      <div class="comparisons">
+        <h3>其他品牌怎麼賣</h3>
+        <p>${esc(c.note)}</p>
+        <ul class="brands">${c.b.map(bench).join('')}</ul>
+        <p class="fine">12/30查核，活動與組合價另註。點選品牌查看來源。</p>
+      </div>
+      <button type="button" class="close" aria-label="收合${esc(c.t)}的材質與比價">${icon('x')}</button>
       <button type="button" class="fold">收合內容${icon('down')}</button>
     </div>`;
   }
@@ -441,14 +437,9 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
   },true);
   rack.innerHTML=cards.map(render).join('');
   const products=[...rack.querySelectorAll('article')];
-  const panels=products.map((article,i)=>{
-    const panel=document.createElement('section');
-    panel.className='details'; panel.id='detail-'+i; panel.hidden=true;
-    panel.setAttribute('aria-labelledby','sub-'+i);
-    rack.append(panel);return panel;
-  });
+  const panels=products.map(article=>article.querySelector('.details'));
   let active=-1;
-  current.forEach((v,i)=>updateCard(i,v,i<3));
+  current.forEach((v,i)=>updateCard(i,v,i<4));
   const nav=document.getElementById('categories');
   const baseTitle=document.title;
   const groupNames=new Map([['all','全部'],['tops','上衣'],['knitwear','針織'],['outerwear','外套'],['pants','褲裝'],['innerwear','內著'],['accessories','配件']]);
@@ -480,7 +471,7 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
     document.title=group==='all'?baseTitle:label+'｜UNIQLO男裝精選';
   }
   function contentTop(){
-    return Math.max(0,nav.getBoundingClientRect().bottom);
+    return Math.max(0,nav.closest('header').getBoundingClientRect().bottom);
   }
   nav.addEventListener('click',e=>{
     const a=e.target.closest('a');
@@ -501,55 +492,59 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
       groupLinks[next].focus({preventScroll:true});
     }
   });
-  function place(){
-    if(active<0)return;
-    const count=parseInt(getComputedStyle(rack).getPropertyValue('--cols'))||1;
-    const pos=shown.indexOf(products[active]);
-    if(pos<0)return;
-    const end=Math.min(shown.length,Math.floor(pos/count)*count+count)-1;
-    const panel=panels[active];
-    if(shown[end].nextElementSibling!==panel)shown[end].after(panel);
-    panel.style.setProperty('--pos',(pos%count+.5)/count*100+'%');
-  }
+  const updates=document.getElementById('updates');
+  updates.querySelector('.close').addEventListener('click',()=>{
+    updates.open=false;
+    updates.querySelector('summary').focus({preventScroll:true});
+  });
+  document.addEventListener('click',e=>{
+    if(updates.open&&!updates.contains(e.target))updates.open=false;
+  });
+  document.addEventListener('focusin',e=>{
+    if(updates.open&&!updates.contains(e.target))updates.open=false;
+  });
   function fold(focus=true){
     if(active<0)return;
-    const article=products[active],button=article.querySelector('.expand'),panel=panels[active];
+    const i=active, article=products[i],button=article.querySelector('.expand');
     button.setAttribute('aria-expanded','false');
     article.classList.remove('selected');
-    panel.hidden=true;panel.replaceChildren();
+    panels[i].hidden=true;panels[i].replaceChildren();
     active=-1;
     if(focus){
       button.focus({preventScroll:true});
-      const bounds=button.getBoundingClientRect();
-      if(bounds.top<contentTop()+4||bounds.bottom>innerHeight)article.scrollIntoView({block:'start'});
+      const bounds=article.getBoundingClientRect();
+      if(bounds.top<contentTop()||bounds.bottom>innerHeight)article.scrollIntoView({block:'start'});
     }
   }
-  function open(i,move=true){
+  function open(i,keyboard){
     if(active===i){fold();return;}
-    const article=products[i],button=article.querySelector('.expand');
-    const start=button.getBoundingClientRect().top;
+    const a=products[i], button=a.querySelector('.expand'),panel=panels[i];
+    const before=button.getBoundingClientRect().top;
     fold(false);active=i;
     button.setAttribute('aria-expanded','true');
-    article.classList.add('selected');
-    const panel=panels[i];
-    panel.innerHTML=detail(cards[i],i);
-    place();panel.hidden=false;
-    if(move){
-      const delta=button.getBoundingClientRect().top-start;
-      if(Math.abs(delta)>1)window.scrollBy(0,delta);
-      const box=panel.getBoundingClientRect();
-      if(box.top>innerHeight*0.38||box.top<contentTop()+12)panel.scrollIntoView({block:'start'});
+    a.classList.add('selected');
+    panel.innerHTML=detail(cards[i],i); panel.hidden=false;
+    const diff=button.getBoundingClientRect().top-before;
+    if(Math.abs(diff)>1)window.scrollBy(0,diff);
+    const row=a.querySelector('.row').getBoundingClientRect();
+    const top=contentTop();
+    if(row.top<top || panel.getBoundingClientRect().bottom>innerHeight-8){
+      if(row.height+138<innerHeight-top)a.scrollIntoView({block:'start'});
+      else panel.scrollIntoView({block:'start'});
     }
+    if(keyboard)panel.querySelector('.close').focus({preventScroll:true});
   }
   rack.addEventListener('click',e=>{
     const toggle=e.target.closest('.expand');
-    if(toggle){
-      open(+toggle.closest('article').dataset.index);
-      if(active>=0 && e.detail===0)panels[active].querySelector('.close').focus({preventScroll:true});
-    }else if(e.target.closest('.close,.fold'))fold();
+    if(toggle)open(+toggle.closest('article').dataset.index,e.detail===0);
+    else if(e.target.closest('.close,.fold'))fold();
   });
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active>=0)fold();});
-  window.addEventListener('resize',place,{passive:true});
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='Escape')return;
+    if(updates.open){
+      updates.open=false;updates.querySelector('summary').focus({preventScroll:true});
+    }else if(active>=0)fold();
+  });
   const productHash=/^(?:p-)?(?:u0{8})?(\d{5})$/;
   rack.addEventListener('change',event=>{
     const combo=event.target;
@@ -575,16 +570,25 @@ header {position:sticky;top:0;z-index:5;min-height:var(--bar);background:#fff;bo
     updateCard(i,cards[i].v.find(v=>v.k===m[1]),true);
     products[i].scrollIntoView({block:'start'});
   }
-  window.addEventListener('hashchange',restore);
-  window.addEventListener('pageshow',()=>{
+  let tick;
+  function refreshFlags(){
+    clearTimeout(tick);
     current.forEach((v,i)=>{
-      if(v.end || (v.name && products[i].querySelector('select').value!==v.k))updateCard(i,v);
+      if(v.end || (v.name && products[i].querySelector('select').value!==v.k)){
+        const focus=active===i && panels[i].contains(document.activeElement);
+        updateCard(i,v);
+        if(focus)panels[i].querySelector('.close').focus({preventScroll:true});
+      }
     });
-  });
-  document.addEventListener('visibilitychange',()=>{
-    if(!document.hidden)current.forEach((v,i)=>{if(v.end&&ended(v.end))updateCard(i,v);});
-  });
+    // A date change can only invalidate a promotion. The last checked price stays intact.
+    const future=cards.flatMap(c=>c.v).filter(v=>v.end&&!ended(v.end)).map(v=>deadline(v.end)+1);
+    if(future.length)tick=setTimeout(refreshFlags,Math.max(30,Math.min(2147483647,Math.min(...future)-Date.now()+10)));
+  }
+  window.addEventListener('hashchange',restore);
+  window.addEventListener('pageshow',refreshFlags);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshFlags();});
   restore();
-})();</script>
+})();
+</script>
 </body>
 </html>
